@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.08-4",
+    "ls": "LS 1.08",
+    "thema": "Prinzipien der motorischen Entwicklung",
+    "frage": "Aus unkontrollierten Massenbewegungen werden mit der Zeit gezielte, differenzierte Bewegungen. Wie heisst dieses Prinzip der motorischen Entwicklung?",
+    "antworten": {
+      "A": "Differenzierung",
+      "B": "Integration",
+      "C": "Variabilität"
+    },
+    "richtig": "A",
+    "erklaerung": "Differenzierung bedeutet, dass aus unkontrollierten Massenbewegungen differenzierte Bewegungen werden. Integration verbindet gezielte Einzelbewegungen zu komplexen Bewegungsmustern.",
+    "quelle": "Kinderpflege S. 157"
+  },
+  {
+    "id": "1.08-5",
+    "ls": "LS 1.08",
+    "thema": "Fordern und überfordern",
+    "frage": "Ein Bewegungsangebot ist für die Gruppe deutlich zu schwierig. Welche Folge ist laut Fachtext am wahrscheinlichsten?",
+    "antworten": {
+      "A": "Die Teilnehmenden langweilen sich schnell.",
+      "B": "Die Teilnehmenden lernen besonders schnell dazu.",
+      "C": "Die Teilnehmenden sind frustriert und verweigern."
+    },
+    "richtig": "C",
+    "erklaerung": "Überforderung führt zu Frustration und Verweigerung. Ein Angebot ohne Herausforderung dagegen langweilt.",
+    "quelle": "GesÖko S. 81"
+  },
+  {
+    "id": "1.08-6",
+    "ls": "LS 1.08",
+    "thema": "Rhythmik",
+    "frage": "Wer entdeckte vor über 100 Jahren die Bedeutung der rhythmischen Bewegung für die Musikpädagogik und entwickelte die Rhythmische Gymnastik?",
+    "antworten": {
+      "A": "Émile Jaques-Dalcroze",
+      "B": "Mimi Scheiblauer",
+      "C": "Elfriede Feudel"
+    },
+    "richtig": "A",
+    "erklaerung": "Jaques-Dalcroze entwickelte die Rhythmische Gymnastik. Scheiblauer entwickelte die Methode zur heilpädagogischen Rhythmik weiter, Feudel nutzte sie in der allgemeinen Pädagogik.",
+    "quelle": "EuE 2 S. 287; HEP 2 S. 330-331"
+  },
+  {
+    "id": "1.08-7",
+    "ls": "LS 1.08",
+    "thema": "Frühkindliche Reflexe",
+    "frage": "Bei einem Neugeborenen werden die Lippen berührt. Welcher frühkindliche Reflex wird dadurch ausgelöst?",
+    "antworten": {
+      "A": "Der Handgreifreflex",
+      "B": "Der Saug-Schluck-Reflex",
+      "C": "Der Fussgreifreflex"
+    },
+    "richtig": "B",
+    "erklaerung": "Die Berührung der Lippen löst den Saug-Schluck-Reflex aus. Der Handgreifreflex führt zum Faustschluss, der Fussgreifreflex zum Einkrallen der Zehen.",
+    "quelle": "HEP 1 S. 152"
+  }
+]

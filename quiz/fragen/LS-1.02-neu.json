@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.02-4",
+    "ls": "LS 1.02",
+    "thema": "Stresshormone",
+    "frage": "Bei Gefahr werden im Körper Stresshormone ins Blut ausgeschüttet. Welche zwei Hormone sind das?",
+    "antworten": {
+      "A": "Insulin und Adrenalin",
+      "B": "Adrenalin und Noradrenalin",
+      "C": "Noradrenalin und Insulin"
+    },
+    "richtig": "B",
+    "erklaerung": "Als Stresshormone gelten Adrenalin und Noradrenalin, die bei Gefahr ins Blut ausgeschüttet werden. Insulin gehört nicht dazu.",
+    "quelle": "Careum HKB A, S. 103"
+  },
+  {
+    "id": "1.02-5",
+    "ls": "LS 1.02",
+    "thema": "Entspannungsverfahren",
+    "frage": "Eine Person spannt gezielt verschiedene Muskelgruppen an und entspannt sie wieder, bis tiefe Entspannung eintritt. Welches Verfahren wendet sie an?",
+    "antworten": {
+      "A": "Autogenes Training",
+      "B": "Supervision",
+      "C": "Progressive Muskelrelaxation"
+    },
+    "richtig": "C",
+    "erklaerung": "Bei der Progressiven Muskelrelaxation nach Jacobsen führt die gezielte An- und Entspannung verschiedener Muskelgruppen zu tiefer Entspannung. Beim Autogenen Training entspannt man sich durch Selbstinstruktionen.",
+    "quelle": "EuE 1, S. 123"
+  },
+  {
+    "id": "1.02-6",
+    "ls": "LS 1.02",
+    "thema": "Coping-Arten",
+    "frage": "Eine Fachperson packt die Ursache ihres Stresses direkt an und beseitigt sie. Welche Art von Coping ist das?",
+    "antworten": {
+      "A": "Problemorientiertes Coping",
+      "B": "Emotionsorientiertes Coping",
+      "C": "Passives Coping"
+    },
+    "richtig": "A",
+    "erklaerung": "Beim problemorientierten Coping wird das Problem gelöst, beim emotionsorientierten Coping werden negative Emotionen abgebaut. So beschreiben es Lazarus und Folkman.",
+    "quelle": "EuE 1, S. 122-123; Careum HKB A, S. 108"
+  },
+  {
+    "id": "1.02-7",
+    "ls": "LS 1.02",
+    "thema": "Burnout einordnen",
+    "frage": "Wie wird Burnout fachlich eingeordnet?",
+    "antworten": {
+      "A": "Als eigene Krankheitsdiagnose im ICD-10",
+      "B": "Als Erschöpfungszustand ohne eigene Diagnose",
+      "C": "Als Form von Eustress bei hoher Leistung"
+    },
+    "richtig": "B",
+    "erklaerung": "Burnout ist ein Erschöpfungszustand, der sich emotional, geistig und körperlich ausdrücken kann. Es ist keine Diagnose in einem Diagnosesystem wie ICD-10 oder DSM-5.",
+    "quelle": "HEP 1, S. 63; Careum HKB A, S. 109"
+  }
+]

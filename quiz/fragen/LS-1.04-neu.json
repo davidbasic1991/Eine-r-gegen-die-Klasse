@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.04-5",
+    "ls": "LS 1.04",
+    "thema": "Formen des Einbezogenseins",
+    "frage": "Welche Form des Einbezogenseins meint die Möglichkeit, sich und seine Fähigkeiten tatsächlich in das gesellschaftliche Leben einzubringen?",
+    "antworten": {
+      "A": "Teilgabe",
+      "B": "Teilnahme",
+      "C": "Teilhabe"
+    },
+    "richtig": "A",
+    "erklaerung": "Die Teilgabe (Zugehörigkeit) bedeutet, Fähigkeiten einzubringen. Die Teilnahme meint Zugang und Dabeisein, die Teilhabe die aktive Mitwirkung und Mitgestaltung.",
+    "quelle": "Careum HKB C Web-PDF, S. 1-2"
+  },
+  {
+    "id": "1.04-6",
+    "ls": "LS 1.04",
+    "thema": "Systemebenen nach Bronfenbrenner",
+    "frage": "Eine Fachperson baut eine gute Beziehung zu den Eltern eines betreuten Kindes auf. Welches System nach Bronfenbrenner ist damit angesprochen?",
+    "antworten": {
+      "A": "Mikrosystem",
+      "B": "Mesosystem",
+      "C": "Exosystem"
+    },
+    "richtig": "B",
+    "erklaerung": "Das Mesosystem umfasst die Beziehungen zwischen mindestens zwei Mikrosystemen, hier zwischen Familie und Kita oder Wohngruppe. Das Mikrosystem wäre die direkte Beziehung innerhalb eines Umfelds, das Exosystem ein Lebensbereich, in dem die Person nicht selbst aktiv ist.",
+    "quelle": "Careum HKB C, S. 19-20"
+  },
+  {
+    "id": "1.04-7",
+    "ls": "LS 1.04",
+    "thema": "Migrationsprozess",
+    "frage": "Eine Person erlebt nach der Migration Missverständnisse und Angst und sieht ihr Herkunftsland plötzlich als viel besser. Welche Phase des Einlebens ist das?",
+    "antworten": {
+      "A": "Phase der Vorfreude auf die neue Kultur",
+      "B": "Phase der Bereitschaft zur Auseinandersetzung",
+      "C": "Phase der Unsicherheiten"
+    },
+    "richtig": "C",
+    "erklaerung": "In der Phase der Unsicherheiten überwiegen Missverständnisse, Angst und Verärgerung, und alte Gewohnheiten werden betont. In der Vorfreude wird das Neue als interessant erlebt, in der dritten Phase werden die Gepflogenheiten geschätzt.",
+    "quelle": "Careum HKB A, S. 149"
+  }
+]

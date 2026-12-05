@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.01-4",
+    "ls": "LS 1.01",
+    "thema": "Rollenbegriffe",
+    "frage": "Wie bezeichnet man die Summe der Verhaltenserwartungen, die an eine soziale Position gestellt werden?",
+    "antworten": {
+      "A": "Soziale Rolle",
+      "B": "Handlungskompetenz",
+      "C": "Soziale Norm"
+    },
+    "richtig": "A",
+    "erklaerung": "Die Summe der Verhaltenserwartungen an eine soziale Position nennt man soziale Rolle. Bei einer erworbenen Berufsposition spricht man von der Berufsrolle.",
+    "quelle": "Careum HKB A, S. 26"
+  },
+  {
+    "id": "1.01-5",
+    "ls": "LS 1.01",
+    "thema": "Drei Lernorte",
+    "frage": "Welcher Lernort der beruflichen Grundbildung vermittelt laut Bildungsplan vor allem die praktischen Fertigkeiten des Berufs?",
+    "antworten": {
+      "A": "Die Schule",
+      "B": "Der Lehrbetrieb",
+      "C": "Der überbetriebliche Kurs"
+    },
+    "richtig": "B",
+    "erklaerung": "Der Lehrbetrieb vermittelt die praktischen Fertigkeiten. Die Schule vermittelt die schulische Bildung, die überbetrieblichen Kurse ergänzen beide Lernorte.",
+    "quelle": "Bildungsplan FaBe 2020, S. 3 und S. 5"
+  },
+  {
+    "id": "1.01-6",
+    "ls": "LS 1.01",
+    "thema": "Rollen gestalten",
+    "frage": "Eine Fachperson definiert ihre bestehende Rolle neu, gestaltet sie kreativ und passt sie neuen Gegebenheiten an. Wie heisst das?",
+    "antworten": {
+      "A": "Role-taking",
+      "B": "Rollenflucht",
+      "C": "Role-making"
+    },
+    "richtig": "C",
+    "erklaerung": "Role-making heisst, eine bestehende Rolle neu zu definieren und weiterzuentwickeln. Role-taking meint, eine Rolle eher passiv zu übernehmen.",
+    "quelle": "HEP Band 1, S. 57"
+  },
+  {
+    "id": "1.01-7",
+    "ls": "LS 1.01",
+    "thema": "Offene und versteckte Erwartungen",
+    "frage": "Die Stellenbeschreibung eines Betriebs hält die Aufgaben der Fachperson schriftlich fest. Um welche Art von Rollenerwartung handelt es sich?",
+    "antworten": {
+      "A": "Um eine offene Rollenerwartung",
+      "B": "Um eine versteckte Rollenerwartung",
+      "C": "Um einen Rollen-Selbstbild-Konflikt"
+    },
+    "richtig": "A",
+    "erklaerung": "Eine Stellenbeschreibung drückt klare, offene Erwartungen aus. Versteckte Erwartungen werden nicht ausgesprochen, etwa die von Nachbar:innen.",
+    "quelle": "HEP Band 1, S. 60-61"
+  }
+]

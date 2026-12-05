@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.06-5",
+    "ls": "LS 1.06",
+    "thema": "Kommunikationsformen",
+    "frage": "Eine Fachperson schreibt vor zwei freien Tagen einen Journaleintrag für das Team. Um welche Kommunikation handelt es sich?",
+    "antworten": {
+      "A": "Um direkte Kommunikation im Zwei-Weg-Modell",
+      "B": "Um indirekte Kommunikation im Ein-Weg-Modell",
+      "C": "Um direkte Kommunikation im Ein-Weg-Modell"
+    },
+    "richtig": "B",
+    "erklaerung": "Sendende und empfangende Person begegnen sich nicht direkt, deshalb ist es indirekte Kommunikation. Rückfragen und eine sichtbare Reaktion sind nicht möglich.",
+    "quelle": "Careum HKB A, S. 235"
+  },
+  {
+    "id": "1.06-6",
+    "ls": "LS 1.06",
+    "thema": "Fragearten",
+    "frage": "Sie möchten, dass Ihr Gegenüber von sich erzählt und selber überlegt. Welche Frage eignet sich dafür?",
+    "antworten": {
+      "A": "«Bist du heute müde gewesen?»",
+      "B": "«Hast du schon etwas gegessen?»",
+      "C": "«Wie hast du dich dabei gefühlt?»"
+    },
+    "richtig": "C",
+    "erklaerung": "Eine offene Frage (W-Frage) kann nicht mit Ja oder Nein beantwortet werden und aktiviert zum Überlegen. A und B sind geschlossene Fragen.",
+    "quelle": "EuE 1, S. 213"
+  },
+  {
+    "id": "1.06-7",
+    "ls": "LS 1.06",
+    "thema": "Eisberg-Modell",
+    "frage": "Beim Eisberg-Modell der Kommunikation: Welche Ebene ist der kleine, sichtbare Teil über der Wasseroberfläche?",
+    "antworten": {
+      "A": "Die Sachebene",
+      "B": "Die Beziehungsebene",
+      "C": "Die Appellebene"
+    },
+    "richtig": "A",
+    "erklaerung": "Sichtbar sind die Inhalte, das Thema und die Sache (ein Siebtel). Die Beziehungsebene mit Gefühlen, Erwartungen und Werten liegt unsichtbar darunter (sechs Siebtel).",
+    "quelle": "Kinderpflege, S. 195"
+  }
+]

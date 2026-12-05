@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.05-4",
+    "ls": "LS 1.05",
+    "thema": "Dreischritt der Selbstbestimmung",
+    "frage": "Nach Walther gehören «Wissen» sowie «Entscheiden, Auswählen» zu einem Schritt der Selbstbestimmung. Zu welchem?",
+    "antworten": {
+      "A": "Selbstleitung",
+      "B": "Selbstverantwortung",
+      "C": "Selbstständigkeit"
+    },
+    "richtig": "A",
+    "erklaerung": "Selbstleitung umfasst das Wissen über sich selbst, andere und Dinge sowie das Abwägen und Wählen. Selbstverantwortung steht für das Wollen und Verantworten, Selbstständigkeit für das Können und Handeln.",
+    "quelle": "Walther 2016, Abb. 3"
+  },
+  {
+    "id": "1.05-5",
+    "ls": "LS 1.05",
+    "thema": "Pro-Kontra-Liste",
+    "frage": "Sie bewerten Alternativen mit einer Pro-Kontra-Liste. Was entscheidet laut Careum darüber, welche Alternative den Vorzug erhält?",
+    "antworten": {
+      "A": "Die Anzahl der Pro-Argumente",
+      "B": "Das Gewicht der einzelnen Argumente",
+      "C": "Die Reihenfolge der Argumente"
+    },
+    "richtig": "B",
+    "erklaerung": "Nicht die Menge der Argumente entscheidet, sondern ihr Gewicht. Ein einziges schwerwiegendes Kontra kann eine Alternative ausschliessen.",
+    "quelle": "Careum HKB C, S. 66-67"
+  },
+  {
+    "id": "1.05-6",
+    "ls": "LS 1.05",
+    "thema": "Beschlüsse im Team",
+    "frage": "Neue Gruppenregeln sollen von allen Betroffenen verstanden und mitgetragen werden. Welche Form der Beschlussfassung ist dafür sinnvoll?",
+    "antworten": {
+      "A": "Einzelentscheidung durch die Leitung",
+      "B": "Mehrheitsentscheidung durch Abstimmung",
+      "C": "Entscheidung im Konsens"
+    },
+    "richtig": "C",
+    "erklaerung": "Im Konsens ist erst entschieden, wenn alle hinter dem Entschluss stehen können. Das ist sinnvoll, wenn die Entscheidung von allen verstanden und mitgetragen werden soll, etwa bei neuen Gruppenregeln.",
+    "quelle": "Careum HKB C, S. 71"
+  },
+  {
+    "id": "1.05-7",
+    "ls": "LS 1.05",
+    "thema": "Entscheiden im Notfall",
+    "frage": "Bei einem Unfall sind Vorgesetzte nicht erreichbar. Was gilt laut Careum für Ihre Entscheidungskompetenz?",
+    "antworten": {
+      "A": "Sie müssen unter Umständen allein entscheiden",
+      "B": "Sie warten, bis die Vorgesetzten erreichbar sind",
+      "C": "Sie überlassen die Entscheidung der Teamsitzung"
+    },
+    "richtig": "A",
+    "erklaerung": "Bei einem Unfall oder einer akuten gesundheitlichen Krise müssen Sie unter Umständen ohne Rücksprache entscheiden, auch wenn Sie üblicherweise nicht zuständig wären.",
+    "quelle": "Careum HKB C, S. 74-75"
+  }
+]

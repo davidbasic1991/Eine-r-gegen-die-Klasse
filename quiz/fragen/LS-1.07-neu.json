@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.07-4",
+    "ls": "LS 1.07",
+    "thema": "Operationalisierung",
+    "frage": "Was bedeutet es, ein Ziel im Betreuungsbereich zu «operationalisieren»?",
+    "antworten": {
+      "A": "Das Ziel in eine Rangfolge bringen",
+      "B": "Das Ziel mit dem Team abstimmen",
+      "C": "Das Ziel messbar machen"
+    },
+    "richtig": "C",
+    "erklaerung": "Operationalisieren heisst messbar machen: Die betreute Person kann eine bestimmte Tätigkeit in bestimmter Art und Zeit ausführen. Nur so lässt sich später auswerten, ob das Ziel erreicht wurde.",
+    "quelle": "Careum ABK N, S. N35"
+  },
+  {
+    "id": "1.07-5",
+    "ls": "LS 1.07",
+    "thema": "Argumente für eine Planung",
+    "frage": "Welche Aussage gehört laut Lehrmittel zu den Argumenten FÜR eine Planung?",
+    "antworten": {
+      "A": "Planung bedeutet Fremdbestimmung der betreuten Personen.",
+      "B": "Nur geplante Ziele lassen sich auswerten.",
+      "C": "Ein festgelegter Ablauf schliesst Kreativität aus."
+    },
+    "richtig": "B",
+    "erklaerung": "Das Argument «Evaluation» besagt, dass sich nur geplante Ziele auswerten lassen. Die beiden anderen Aussagen sind Argumente gegen eine Planung (Verplanung, Kreativität).",
+    "quelle": "Careum HKB B, S. 20"
+  },
+  {
+    "id": "1.07-6",
+    "ls": "LS 1.07",
+    "thema": "IPERKA",
+    "frage": "Sie haben zwei Lösungsvarianten geprüft und wählen jetzt eine davon verbindlich aus. Welcher IPERKA-Schritt ist das?",
+    "antworten": {
+      "A": "Planen",
+      "B": "Informieren",
+      "C": "Entscheiden"
+    },
+    "richtig": "C",
+    "erklaerung": "Beim Entscheiden wird eine Lösungsvariante ausgewählt, und zwar ohne lange zu zögern, sonst engen Sachzwänge die Möglichkeiten ein. Beim Planen werden die Varianten erst ausgearbeitet.",
+    "quelle": "IPERKA-Merkblatt, S. 2-5"
+  },
+  {
+    "id": "1.07-7",
+    "ls": "LS 1.07",
+    "thema": "Gruppenaktivität",
+    "frage": "Ab wie vielen betreuten Personen spricht man laut Unterrichtsmaterial von einer Gruppenaktivität?",
+    "antworten": {
+      "A": "Ab zwei betreuten Personen",
+      "B": "Ab drei betreuten Personen",
+      "C": "Ab fünf betreuten Personen"
+    },
+    "richtig": "B",
+    "erklaerung": "Eine Gruppenaktivität richtet sich an mindestens drei betreute Personen mit gemeinsamer Aufgabe oder gemeinsamem Erlebnisraum. Eine Einzelaktivität ist dagegen eine 1:1-Situation ohne Peer-Gruppe.",
+    "quelle": "Unterrichtsmaterial LS 1.07, Abschnitt 1.1"
+  }
+]
