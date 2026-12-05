@@ -1,5 +1,44 @@
 [
-  {"id":"1.02-1","ls":"LS 1.02","thema":"Stressphasen nach Selye","frage":"In welcher Stressphase nach Selye werden die bereitgestellten Energien verbraucht und die Stresshormone abgebaut?","antworten":{"A":"In der Alarmreaktion","B":"In der Widerstandsphase","C":"In der Erschöpfungsphase"},"richtig":"B","erklaerung":"In der Widerstandsphase setzt sich der Mensch aktiv mit der Gefahr auseinander oder flieht, dabei baut der Körper die Stresshormone ab. In der Alarmreaktion werden die Reserven erst aktiviert, in der Erschöpfung werden weiter Stresshormone ausgeschüttet.","quelle":"Careum HKB A, S. 106"},
-  {"id":"1.02-2","ls":"LS 1.02","thema":"Copingstrategien","frage":"Eine Fachperson legt einen Streit mit einem Teammitglied durch ein klärendes Gespräch bei. Welche Form des Copings nach Lazarus und Folkman ist das?","antworten":{"A":"Emotionsorientiertes Coping, weil es Gefühle abbaut","B":"Vermeidung, weil der Konflikt umgangen wird","C":"Problemorientiertes Coping, weil es das Problem löst"},"richtig":"C","erklaerung":"Problemorientiertes Coping umfasst Handlungen, die das Problem lösen, das klärende Gespräch ist dafür das Beispiel im Fachtext. Emotionsorientiertes Coping zielt dagegen auf den Abbau negativer Gefühle, etwa durch Ablenkung.","quelle":"EuE 1, S. 122-123"},
-  {"id":"1.02-3","ls":"LS 1.02","thema":"Stressoren nach Zeitspanne","frage":"Eine Belastung tritt immer wieder auf, aber nur zu bestimmten Tageszeiten, etwa Strassenlärm zu Stosszeiten. Welche Art Stressor ist das?","antworten":{"A":"Ein chronisch-intermittierender Stressor","B":"Ein chronischer Stressor","C":"Eine Sequenz von Stressoren"},"richtig":"A","erklaerung":"Chronisch-intermittierende Stressoren treten immer wieder auf, zum Beispiel tageszeitabhängig. Chronische Stressoren sind dagegen Dauerbelastungen wie eine Sucht, Sequenzen sind kurzzeitige Belastungen wie Prüfungen.","quelle":"Careum HKB A, S. 103-104"}
+  {
+    "id": "1.02-1",
+    "ls": "LS 1.02",
+    "thema": "Eustress und Disstress",
+    "frage": "Eine Fachperson plant ein grosses Fest. Trotz hoher Arbeitsdichte empfindet sie Freude, Begeisterung und Stolz. Welche Form von Stress erlebt sie?",
+    "antworten": {
+      "A": "Disstress",
+      "B": "Eustress",
+      "C": "Überforderung"
+    },
+    "richtig": "B",
+    "erklaerung": "Eustress bringt uns in Bewegung, mobilisiert gesund unsere Kräfte und erfüllt uns mit Zufriedenheit. Disstress ist mit Hektik und psychischer Belastung verbunden, Überforderung heisst, dass die Anforderungen die eigenen Kapazitäten übersteigen.",
+    "quelle": "Careum HKB A, S. 102-103"
+  },
+  {
+    "id": "1.02-2",
+    "ls": "LS 1.02",
+    "thema": "Copingstrategien",
+    "frage": "Eine Fachperson bearbeitet belastende Ereignisse aus dem Berufsalltag regelmässig mit einer externen Fachperson. Welche Copingstrategie nutzt sie?",
+    "antworten": {
+      "A": "Selbstpflege",
+      "B": "Work-Life-Balance",
+      "C": "Supervision"
+    },
+    "richtig": "C",
+    "erklaerung": "Supervision ist die Bearbeitung beruflicher Ereignisse mit einer externen Fachperson und gehört zu den beruflichen Copingstrategien. Selbstpflege heisst, neben der Pflege anderer auf sich selbst zu achten, Work-Life-Balance meint das ausgewogene Verhältnis der Lebensfelder.",
+    "quelle": "Careum HKB A, S. 108"
+  },
+  {
+    "id": "1.02-3",
+    "ls": "LS 1.02",
+    "thema": "Burnout-Phasen",
+    "frage": "Eine Fachperson ist hochmotiviert, verzichtet auf Pausen und übernimmt freiwillig jeden Zusatzdienst. In welcher Phase der Burnout-Entwicklung steht sie?",
+    "antworten": {
+      "A": "In der Phase Idealismus (Anfangsphase)",
+      "B": "In der Einbruchphase",
+      "C": "In der Abbauphase"
+    },
+    "richtig": "A",
+    "erklaerung": "In der ersten Phase treibt Freude und grosser Einsatz an, Erholung wird aber schon vernachlässigt. Erschöpfung und körperliche Beschwerden zeigen sich erst im Einbruch, Rückzug und Distanz im Abbau.",
+    "quelle": "Careum HKB A, S. 110; Unterrichtsmaterial LS 1.02, Abschnitt 5"
+  }
 ]
