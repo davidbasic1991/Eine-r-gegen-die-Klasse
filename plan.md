@@ -131,3 +131,47 @@ Abschnitt 1 → Task 1 · Abschnitt 2 (Start, Wand, Ablauf 1–6) → Task 2 Ste
 - Prüfskript: `python3 -I quiz/pruefe_fragen.py` (alle 48) oder `--nur LS-2` (nur die eigenen Dateien; Buchstabenverteilung wird dann nicht geprüft).
 - Richtige Buchstaben LS 1.x: A 8 · B 9 · C 9. Für die Balance (je 12–20 über alle 48) braucht LS 2.x ungefähr A 8 · B 7 · C 7.
 - Fachrichtungsmarken in den Quellen: `data-bs-fr="kind|mmb"` zeigt, aus welchem Buch bzw. Kontext ein Absatz stammt; Lehrpersonen-Ebene = Elemente mit Klasse `ebenen` bzw. `ansicht-box lp`.
+
+---
+
+## Runde 2 (5.12.2026): 52 neue Fragen, total 100
+
+Davids Auftrag: Die App läuft jetzt im Denkraum (lernende.app, Beamer mit Handys). Die Lernenden stimmen über die Lernsituation ab, darum braucht jede LS etwa 7 Fragen.
+
+**Aufteilung**
+- Claude A: 30 neue Fragen LS 1.01–1.08 (8 Sonnet-Agenten), Kreuzprüfung der 22 neuen LS-2.x-Fragen (1 Sonnet), Haiku-Prüfung Doppelungen und Sprache, Einbau in die App.
+- Claude B: 22 neue Fragen LS 2.01–2.06 (6 Sonnet-Agenten), Kreuzprüfung der 30 neuen LS-1.x-Fragen (1 Sonnet), Haiku-Prüfung Doppelungen und Sprache. An der App nichts.
+
+**Neue Fragen je LS** (Soll im Prüfskript `quiz/pruefe_fragen.py` ist schon angepasst)
+
+| LS | bisher | neu | total | richtige Buchstaben der neuen |
+|---|---|---|---|---|
+| 1.01 | 3 | 4 | 7 | A B C A |
+| 1.02 | 3 | 4 | 7 | B C A B |
+| 1.03 | 3 | 4 | 7 | C A B C |
+| 1.04 | 4 | 3 | 7 | A B C |
+| 1.05 | 3 | 4 | 7 | A B C A |
+| 1.06 | 4 | 3 | 7 | B C A |
+| 1.07 | 3 | 4 | 7 | C B C B |
+| 1.08 | 3 | 4 | 7 | A C A B |
+| 2.01 | 4 | 4 | 8 | A B C C |
+| 2.02 | 4 | 4 | 8 | B C A A |
+| 2.03 | 3 | 4 | 7 | C A B B |
+| 2.04 | 4 | 3 | 7 | A B C |
+| 2.05 | 4 | 3 | 7 | C A B |
+| 2.06 | 3 | 4 | 7 | B C A C |
+
+Buchstaben LS 2.x neu: A 7, B 7, C 8. LS 1.x neu: je 10 (Claude A verteilt selbst).
+
+**Dateien und ids**
+- Neue Fragen in eigene Dateien: `quiz/fragen/LS-x.xx-neu.json` (die alten Dateien bleiben unverändert).
+- ids laufen weiter: LS 2.01 hat 2.01-1 bis 2.01-4, die neuen heissen 2.01-5 bis 2.01-8.
+- Keine Frage darf eine bestehende wiederholen oder fast gleich fragen (das Skript meldet gleichen Fragetext; inhaltliche Nähe prüft die Haiku-Runde).
+- Gleiche Regeln wie Runde 1: fachrichtungsneutral (nichts, was nur im Kind- oder nur im MmB-Kasten `data-bs-fr` steht), keine Lehrpersonen-Ebene, Quelle Buch und Seite aus dem Absatz, Schweizer «ss», «», keine Gedanken- oder Geviertstriche, Erklärung höchstens 2 Sätze, Distraktoren plausibel und eindeutig falsch.
+- Prüfen: `python3 -I quiz/pruefe_fragen.py --nur LS-2` (prüft Schema; die Zahl stimmt erst, wenn alles da ist).
+- `fragen.js` erzeugt nur Claude A (`baue_fragen_js.py`).
+
+**Signale (Commit-Titel)**
+- «Fragen LS 2.x Runde 2 fertig» (B), «Fragen LS 1.x Runde 2 fertig» (A)
+- «Prüfung LS 1.x Runde 2 fertig» (B, Protokoll `quiz/pruefung-LS1-runde2.md`), «Prüfung LS 2.x Runde 2 fertig» (A, `quiz/pruefung-LS2-runde2.md`)
+- Befunde arbeitet jeweils der Autor ein. Vor jedem Push `git pull --rebase`.

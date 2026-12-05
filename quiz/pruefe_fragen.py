@@ -4,8 +4,9 @@ Aufruf: python3 -I quiz/pruefe_fragen.py [--nur LS-1]  (--nur prüft nur Dateien
 import json, sys, glob, os, re
 from collections import Counter
 
-SOLL = {"LS 1.01":3,"LS 1.02":3,"LS 1.03":3,"LS 1.04":4,"LS 1.05":3,"LS 1.06":4,"LS 1.07":3,"LS 1.08":3,
-        "LS 2.01":4,"LS 2.02":4,"LS 2.03":3,"LS 2.04":4,"LS 2.05":4,"LS 2.06":3}
+# Runde 2 (5.12.2026): 100 Fragen, etwa 7 je LS (LS 1.x: 26 + 30, LS 2.x: 22 + 22)
+SOLL = {"LS 1.01":7,"LS 1.02":7,"LS 1.03":7,"LS 1.04":7,"LS 1.05":7,"LS 1.06":7,"LS 1.07":7,"LS 1.08":7,
+        "LS 2.01":8,"LS 2.02":8,"LS 2.03":7,"LS 2.04":7,"LS 2.05":7,"LS 2.06":7}
 FELDER = ["id","ls","thema","frage","antworten","richtig","erklaerung","quelle"]
 hier = os.path.dirname(os.path.abspath(__file__))
 nur = sys.argv[sys.argv.index("--nur")+1] if "--nur" in sys.argv else None
@@ -38,6 +39,11 @@ for d in dateien:
         if re.search(r"[\"„“”]", " ".join(texte)): fehler.append(f"{fid}: Anführungszeichen nicht «»")
         alle.append(f)
 
+# Doppelte Fragen (gleicher Fragetext, Gross/Klein und Satzzeichen egal)
+norm = Counter(re.sub(r"\W+"," ",f.get("frage","").lower()).strip() for f in alle)
+for txt,n in norm.items():
+    if n > 1: fehler.append(f"Frage doppelt ({n}×): {txt[:60]}")
+
 zahl = Counter(f.get("ls") for f in alle)
 for ls,n in soll.items():
     if zahl.get(ls,0) != n: fehler.append(f"{ls}: {zahl.get(ls,0)} statt {n} Fragen")
@@ -46,7 +52,7 @@ if len(alle) != total: fehler.append(f"{len(alle)} von {total} Fragen")
 if not nur and len(alle) == total:
     b = Counter(f.get("richtig") for f in alle)
     for x in "ABC":
-        if not 12 <= b.get(x,0) <= 20: fehler.append(f"Buchstabe {x}: {b.get(x,0)}× (erlaubt 12–20)")
+        if not 28 <= b.get(x,0) <= 40: fehler.append(f"Buchstabe {x}: {b.get(x,0)}× (erlaubt 28–40)")
 if fehler:
     print("FAIL"); [print(" -", e) for e in fehler]; sys.exit(1)
 b = Counter(f.get("richtig") for f in alle)
