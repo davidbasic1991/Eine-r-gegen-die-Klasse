@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.01-1",
+    "ls": "LS 2.01",
+    "thema": "Konflikt oder Meinungsverschiedenheit",
+    "frage": "Was macht aus einer Meinungsverschiedenheit einen Konflikt?",
+    "antworten": {
+      "A": "Eine Person fühlt sich durch die andere im Handeln eingeschränkt.",
+      "B": "Die Beteiligten vertreten zu einer Sache unterschiedliche Meinungen.",
+      "C": "Die Beteiligten zeigen ihren Ärger offen und werden dabei laut."
+    },
+    "richtig": "A",
+    "erklaerung": "Entscheidend ist die Beeinträchtigung: Solange niemand im Handeln eingeschränkt wird, besteht nur eine Meinungsverschiedenheit. Fühlt sich eine Person durch die andere in ihrem Handeln eingeschränkt, besteht ein Konflikt.",
+    "quelle": "Careum HKB A, S. 267-268"
+  },
+  {
+    "id": "2.01-2",
+    "ls": "LS 2.01",
+    "thema": "Heisse und kalte Konflikte",
+    "frage": "Woran erkennen Sie nach Glasl einen kalten Konflikt?",
+    "antworten": {
+      "A": "Angriff und Verteidigung sind für alle Beteiligten klar sichtbar.",
+      "B": "Sichtbare Aktivitäten erlahmen, man streitet nur noch indirekt.",
+      "C": "Die Parteien argumentieren offen in Schwarz-Weiss-Kategorien."
+    },
+    "richtig": "B",
+    "erklaerung": "Kalte Konflikte führen zu einer zunehmenden Lähmung aller äusserlich sichtbaren Aktivitäten, die Auseinandersetzung findet nur indirekt statt. Offen sichtbarer Angriff und Verteidigung kennzeichnen dagegen heisse Konflikte.",
+    "quelle": "Careum HKB A, S. 271"
+  },
+  {
+    "id": "2.01-3",
+    "ls": "LS 2.01",
+    "thema": "Eskalationsebenen nach Glasl",
+    "frage": "Auf welcher Ebene der Konflikteskalation nach Glasl ist die «Beziehung» Gegenstand des Konflikts?",
+    "antworten": {
+      "A": "Auf der ersten Ebene, win-win",
+      "B": "Auf der dritten Ebene, lose-lose",
+      "C": "Auf der zweiten Ebene, win-lose"
+    },
+    "richtig": "C",
+    "erklaerung": "Auf der zweiten Ebene (win-lose) ist die «Beziehung» Gegenstand des Konflikts, und zur Lösung ist externe Hilfe nötig. Auf der ersten Ebene geht es noch um eine «Sache», auf der dritten nur noch um gegenseitige Zerstörung.",
+    "quelle": "Careum HKB A, S. 271-272"
+  },
+  {
+    "id": "2.01-4",
+    "ls": "LS 2.01",
+    "thema": "Gewaltfreie Kommunikation",
+    "frage": "Was unterscheidet in der Gewaltfreien Kommunikation eine Bitte von einer Forderung?",
+    "antworten": {
+      "A": "Wer bittet, akzeptiert auch ein «Nein» des Gegenübers.",
+      "B": "Wer bittet, sagt klar, was er vom anderen nicht will.",
+      "C": "Wer bittet, formuliert sein Anliegen möglichst allgemein."
+    },
+    "richtig": "A",
+    "erklaerung": "Eine Bitte unterscheidet sich von einer Forderung dadurch, dass die bittende Person auch ein «Nein» akzeptiert und nur eine freiwillige Zustimmung wünscht. Bitten werden zudem positiv formuliert, also mit dem, was man will, nicht mit dem, was man nicht will.",
+    "quelle": "Careum HKB A, S. 288"
+  }
+]

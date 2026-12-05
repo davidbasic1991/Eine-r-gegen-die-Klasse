@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.05-1",
+    "ls": "LS 2.05",
+    "thema": "Handlungsfähigkeit",
+    "frage": "Wer ist gemäss Zivilgesetzbuch handlungsfähig?",
+    "antworten": {
+      "A": "Wer volljährig ist, unabhängig von der Urteilsfähigkeit",
+      "B": "Wer volljährig und urteilsfähig ist",
+      "C": "Wer urteilsfähig ist, unabhängig vom Alter"
+    },
+    "richtig": "B",
+    "erklaerung": "Handlungsfähig ist laut Art. 13 ZGB, wer volljährig und urteilsfähig ist. Nur dann kann eine Person durch ihre Handlungen Rechte und Pflichten begründen.",
+    "quelle": "Careum HKB A, S. 68-69"
+  },
+  {
+    "id": "2.05-2",
+    "ls": "LS 2.05",
+    "thema": "Meldung an die KESB",
+    "frage": "Was soll in einer Meldung an die KESB beschrieben werden?",
+    "antworten": {
+      "A": "Tatsächliche Wahrnehmungen und Beobachtungen",
+      "B": "Begründete Vermutungen und eine erste Diagnose",
+      "C": "Nur Tatsachen, die bereits bewiesen sind"
+    },
+    "richtig": "A",
+    "erklaerung": "Gemeldet werden tatsächliche Wahrnehmungen und Beobachtungen, nicht Mutmassungen oder Diagnosen. Beweisen muss die meldende Person die Gefährdung nicht.",
+    "quelle": "Careum HKB A, S. 73"
+  },
+  {
+    "id": "2.05-3",
+    "ls": "LS 2.05",
+    "thema": "Integrität",
+    "frage": "Was bedeutet das Recht betreuter Personen auf Integrität?",
+    "antworten": {
+      "A": "Das Recht, über alle eigenen Angelegenheiten allein zu entscheiden",
+      "B": "Das Recht auf ein Leben ganz ohne Integritätsverletzungen",
+      "C": "Das Recht auf körperliche und seelische Unversehrtheit"
+    },
+    "richtig": "C",
+    "erklaerung": "Integrität bedeutet Unverletzlichkeit, also physische und psychische Unversehrtheit. Ein Leben ganz ohne Integritätsverletzungen ist laut Lehrmittel allerdings nicht möglich.",
+    "quelle": "Careum HKB A, S. 39"
+  },
+  {
+    "id": "2.05-4",
+    "ls": "LS 2.05",
+    "thema": "Berufskodex: Empowerment",
+    "frage": "Wie wird «Empowerment» in den Grundsätzen des Berufskodex verstanden?",
+    "antworten": {
+      "A": "Als Grundwert der Selbstbefähigung, nicht als Methode",
+      "B": "Als Methode, mit der die Fachperson Ziele festlegt",
+      "C": "Als Recht, am gesellschaftlichen Leben teilzuhaben"
+    },
+    "richtig": "A",
+    "erklaerung": "Empowerment bedeutet Selbstbefähigung und/oder Selbstermächtigung und ist keine Methode, sondern ein Grundwert. Das Recht auf Teilhabe am gesellschaftlichen Leben beschreibt den Grundsatz Partizipation.",
+    "quelle": "Careum HKB A, S. 43-44"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.04-1",
+    "ls": "LS 2.04",
+    "thema": "Konzept der Menschenwürde",
+    "frage": "Was kennzeichnet die kontingente (abhängige) Würde?",
+    "antworten": {
+      "A": "Sie wird erworben und kann wieder verloren gehen.",
+      "B": "Sie wohnt jedem Menschen inne und muss nicht errungen werden.",
+      "C": "Sie ist in Art. 1 der AEMR für alle Menschen verankert."
+    },
+    "richtig": "A",
+    "erklaerung": "Die kontingente Würde hängt von Stellung, Prestige und Ansehen ab und kann verloren gehen, etwa mit dem Arbeitsplatz. Die inhärente Würde dagegen wohnt jedem Menschen inne; sie ist es, die Fachpersonen Betreuung achten und wahren.",
+    "quelle": "Careum HKB A, S. 36"
+  },
+  {
+    "id": "2.04-2",
+    "ls": "LS 2.04",
+    "thema": "Allgemeine Erklärung der Menschenrechte",
+    "frage": "Welche Aussage zur Allgemeinen Erklärung der Menschenrechte (AEMR) von 1948 trifft zu?",
+    "antworten": {
+      "A": "Sie ist für alle UNO-Mitgliedstaaten juristisch verbindlich.",
+      "B": "Sie umfasst 54 Artikel und beruht auf drei Prinzipien.",
+      "C": "Sie ist juristisch nicht verbindlich, aber moralisch gewichtig."
+    },
+    "richtig": "C",
+    "erklaerung": "Die AEMR ist juristisch nicht verbindlich, hat moralisch und politisch aber weltweit grosses Gewicht. 54 Artikel und drei Prinzipien beschreiben die UN-Kinderrechtskonvention, die AEMR hat 30 Artikel.",
+    "quelle": "Careum HKB A, S. 49"
+  },
+  {
+    "id": "2.04-3",
+    "ls": "LS 2.04",
+    "thema": "Wie eine Haltung entsteht",
+    "frage": "Drei Faktoren beeinflussen die Haltung. Bei welchem setzt man sich aktiv mit übernommenen Werten und Normen auseinander?",
+    "antworten": {
+      "A": "Sozialisationsinstanzen",
+      "B": "Selbstreflexion",
+      "C": "Gesellschaft"
+    },
+    "richtig": "B",
+    "erklaerung": "Der Mensch übernimmt nicht unreflektiert alle Werte und Normen, sondern setzt sich aktiv damit auseinander. Deshalb hat die Selbstreflexion eine grosse Bedeutung für die Entwicklung der eigenen Haltung.",
+    "quelle": "Careum HKB A, S. 46"
+  },
+  {
+    "id": "2.04-4",
+    "ls": "LS 2.04",
+    "thema": "Humanistisches Menschenbild, Grundhaltungen nach Rogers",
+    "frage": "Welche Grundhaltung nach Carl Rogers steht für Echtheit und Authentizität?",
+    "antworten": {
+      "A": "Empathie",
+      "B": "Bedingungslose Wertschätzung",
+      "C": "Kongruenz"
+    },
+    "richtig": "C",
+    "erklaerung": "Rogers nennt drei Grundhaltungen: Kongruenz (Echtheit, Authentizität), Empathie (einfühlendes Verstehen) und bedingungslose positive Zuwendung (Wertschätzung).",
+    "quelle": "EuE 1, S. 176"
+  }
+]

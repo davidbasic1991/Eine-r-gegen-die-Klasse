@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2.03-1",
+    "ls": "LS 2.03",
+    "thema": "Psychologische Rollen",
+    "frage": "Welche Rolle versucht, Konfliktspannung und Leistungsdruck zu neutralisieren, indem sie von schwierigen Themen ablenkt?",
+    "antworten": {
+      "A": "Gerechte:r",
+      "B": "Mitläufer:in",
+      "C": "Clown:in"
+    },
+    "richtig": "C",
+    "erklaerung": "Die Clown:in lenkt von schwierigen Themen ab und hilft so, Spannung zu entladen, bevor sie den Höhepunkt erreicht. Die Gerechten sorgen für Solidarität, Mitläufer:innen passen sich dem einflussreichsten Mitglied an.",
+    "quelle": "Careum HKB C, S. 116"
+  },
+  {
+    "id": "2.03-2",
+    "ls": "LS 2.03",
+    "thema": "Gruppenphasen nach Tuckman",
+    "frage": "In welcher Phase nach Tuckman einigen sich die Mitglieder auf gemeinsame Regeln und Normen, und ein Wir-Gefühl entsteht?",
+    "antworten": {
+      "A": "Norming: Konsolidierungsphase",
+      "B": "Storming: Konfliktphase",
+      "C": "Forming: Orientierungsphase"
+    },
+    "richtig": "A",
+    "erklaerung": "In der Konsolidierungsphase (Norming) einigen sich die Mitglieder auf Regeln, Normen und Sanktionen, und es entwickelt sich ein Wir-Gefühl. In der Konfliktphase ist ein Gefühl von Zusammengehörigkeit noch kaum vorhanden.",
+    "quelle": "HEP 1, S. 623"
+  },
+  {
+    "id": "2.03-3",
+    "ls": "LS 2.03",
+    "thema": "Begleitung der Gruppenphasen",
+    "frage": "Wie verhält sich die Fachperson Betreuung in der Storming-Phase bei der Positionierung und Rollenverteilung?",
+    "antworten": {
+      "A": "Sie teilt die Rollen zu, damit der Streit endet.",
+      "B": "Sie hält sich zurück und überlässt die Einigung der Gruppe.",
+      "C": "Sie vermeidet Konflikte und spricht diese nicht an."
+    },
+    "richtig": "B",
+    "erklaerung": "Bei der Positionierung und Rollenverteilung soll sich die Fachperson zurückhalten und den Einigungsprozess möglichst den betreuten Personen überlassen. Konflikte soll sie dabei offen ansprechen und die Gruppe bei deren Lösung unterstützen.",
+    "quelle": "Careum HKB C, Kap. 3.4.2 B, PDF-S. 5-6"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2.06-1",
+    "ls": "LS 2.06",
+    "thema": "Psychosexuelle Entwicklung nach Freud",
+    "frage": "Welche Phase nach Freud im 3. bis 5. Lebensjahr wird auch «kleine Pubertät» genannt?",
+    "antworten": {
+      "A": "Die anale Phase",
+      "B": "Die Latenzphase",
+      "C": "Die phallische Phase"
+    },
+    "richtig": "C",
+    "erklaerung": "In der Entwicklungstabelle steht für das 3. bis 5. Lebensjahr die phallische Phase («kleine Pubertät»). Die anale Phase betrifft das 2. Lebensjahr, die Latenzphase das 6. bis 12. Lebensjahr.",
+    "quelle": "Careum HKB C, S. 143-149, Tab. 35"
+  },
+  {
+    "id": "2.06-2",
+    "ls": "LS 2.06",
+    "thema": "Bausteine der sexuellen Identität",
+    "frage": "Welcher Baustein der sexuellen Identität umfasst die gesellschaftlichen Erwartungen und Normen, was typisch männlich oder weiblich ist?",
+    "antworten": {
+      "A": "Das psychische Geschlecht",
+      "B": "Das soziale Geschlecht",
+      "C": "Das biologische Geschlecht"
+    },
+    "richtig": "B",
+    "erklaerung": "Das soziale Geschlecht (Gender) umfasst die gesellschaftlichen Erwartungen und Normen, die als typisch männlich oder typisch weiblich gelten. Das psychische Geschlecht beschreibt, wie man sich fühlt, das biologische die Körpermerkmale.",
+    "quelle": "Careum HKB C, S. 141"
+  },
+  {
+    "id": "2.06-3",
+    "ls": "LS 2.06",
+    "thema": "Drei-Kreis-Modell nach Sporken",
+    "frage": "Was gehört im Drei-Kreis-Modell nach Sporken zum mittleren Bereich der Sexualität?",
+    "antworten": {
+      "A": "Beziehungen emotional gestalten, Nähe und Zärtlichkeit",
+      "B": "Zwischenmenschliche Intimität, genitale Lust und Geschlechtsakt",
+      "C": "Sich als Mann oder Frau fühlen, geschlechtsbezogenes Alltagsverhalten"
+    },
+    "richtig": "A",
+    "erklaerung": "Der mittlere Bereich umfasst die Fähigkeit, Beziehungen emotional auszugestalten, sowie alle Formen von Nähe und Zärtlichkeit. Intimität, genitale Lust und Geschlechtsakt bilden den Kernbereich, die Geschlechtlichkeit im Alltag die umfassende Ebene.",
+    "quelle": "Careum HKB C, S. 140, Abb. 12"
+  }
+]

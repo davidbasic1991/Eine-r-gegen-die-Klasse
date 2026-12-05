@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.02-1",
+    "ls": "LS 2.02",
+    "thema": "Asymmetrische Beziehungen",
+    "frage": "Wodurch sind asymmetrische Beziehungen, etwa zwischen Eltern und Kindern, gekennzeichnet?",
+    "antworten": {
+      "A": "Gleichrangigkeit und Begegnung auf Augenhöhe",
+      "B": "Ungleiche Verteilung von Wissen, Einfluss und Macht",
+      "C": "Endlose Anlage und gemeinsame Weiterentwicklung"
+    },
+    "richtig": "B",
+    "erklaerung": "Asymmetrische Beziehungen sind durch eine ungleichmässige Verteilung an Informationen, Wissenszugängen, Einfluss und Macht gekennzeichnet. Gleichrangigkeit kennzeichnet symmetrische Beziehungen, die endlose Anlage intime Beziehungen und Freundschaften.",
+    "quelle": "HEP 1, S. 330"
+  },
+  {
+    "id": "2.02-2",
+    "ls": "LS 2.02",
+    "thema": "Resilienz",
+    "frage": "Wo entsteht Resilienz, also psychische Widerstandskraft, laut Lehrmittel?",
+    "antworten": {
+      "A": "Durch Abhärtung in frühen Schicksalsschlägen",
+      "B": "Durch Befriedigung der physiologischen Grundbedürfnisse",
+      "C": "In förderlichen und belastbaren Beziehungen"
+    },
+    "richtig": "C",
+    "erklaerung": "Resilienz entsteht in förderlichen und belastbaren Beziehungen, in denen emotionale Sicherheit, Bestätigung, konstruktive Kritik und Unterstützung zuverlässig erlebt werden.",
+    "quelle": "HEP 1, S. 331"
+  },
+  {
+    "id": "2.02-3",
+    "ls": "LS 2.02",
+    "thema": "Funktionen der Familie",
+    "frage": "Welche Funktion der Familie beschreibt sie als Schutz- und Rückzugsraum mit Nestwärme und Geborgenheit?",
+    "antworten": {
+      "A": "Regeneration",
+      "B": "Sozialisation",
+      "C": "Produktion"
+    },
+    "richtig": "A",
+    "erklaerung": "Bei der Regeneration ist die Familie ein Ort der Sicherheit und des privaten Rückzugs mit Nestwärme und Geborgenheit. Produktion meint die materielle Versorgung, Sozialisation das Hineinwachsen in die Gesellschaft.",
+    "quelle": "HEP 2, S. 177; Careum HKB A, S. 156"
+  },
+  {
+    "id": "2.02-4",
+    "ls": "LS 2.02",
+    "thema": "Erziehung und Sozialisation",
+    "frage": "Wie verhalten sich Erziehung und Sozialisation zueinander?",
+    "antworten": {
+      "A": "Erziehung ist weiter gefasst, Sozialisation ist ein Teil davon",
+      "B": "Sozialisation ist weiter gefasst, Erziehung ist ein Teil davon",
+      "C": "Beide sind stets gezielte, bewusst gesteuerte Prozesse"
+    },
+    "richtig": "B",
+    "erklaerung": "Sozialisation ist viel weiter gefasst als Erziehung; Erziehungs- und Bildungsprozesse sind ein Teil der Sozialisation. Nur Erziehung ist absichtsvoll und gezielt, Sozialisation umfasst auch unbeabsichtigte Lernprozesse.",
+    "quelle": "Kinderpflege, S. 247"
+  }
+]
