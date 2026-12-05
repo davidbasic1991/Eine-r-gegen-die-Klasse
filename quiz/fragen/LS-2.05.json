@@ -31,15 +31,15 @@
     "id": "2.05-3",
     "ls": "LS 2.05",
     "thema": "Integrität",
-    "frage": "Was bedeutet das Recht betreuter Personen auf Integrität?",
+    "frage": "Was meint «Integrität», wenn vom Recht betreuter Personen auf Integrität die Rede ist?",
     "antworten": {
-      "A": "Das Recht, über alle eigenen Angelegenheiten allein zu entscheiden",
-      "B": "Das Recht auf ein Leben ganz ohne Integritätsverletzungen",
-      "C": "Das Recht auf körperliche und seelische Unversehrtheit"
+      "A": "Selbstbestimmung über alle eigenen Angelegenheiten",
+      "B": "Treue zu sich selbst und den eigenen Prinzipien",
+      "C": "Körperliche und seelische Unversehrtheit"
     },
     "richtig": "C",
-    "erklaerung": "Integrität bedeutet Unverletzlichkeit, also physische und psychische Unversehrtheit. Ein Leben ganz ohne Integritätsverletzungen ist laut Lehrmittel allerdings nicht möglich.",
-    "quelle": "Careum HKB A, S. 39"
+    "erklaerung": "Das Recht auf Integrität ist das Recht auf physische und psychische Unversehrtheit. Sich selbst und den eigenen Prinzipien treu zu sein, meint die zweite Bedeutung, «integer» sein, wofür eine Person selbst verantwortlich ist.",
+    "quelle": "Careum HKB A, S. 39-40"
   },
   {
     "id": "2.05-4",
