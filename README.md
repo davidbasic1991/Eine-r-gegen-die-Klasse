@@ -6,7 +6,7 @@ Eine Person spielt vorne gegen die Klasse als Gegner-Wand: 48 Multiple-Choice-Fr
 
 ## Inhalt
 
-- `plan.md`: Umsetzungsplan (Variante «Maximum»: 14 Frage-Subagenten Opus 5.5, 1 Prüf-Subagent Fable 5.2)
+- `plan.md`: Umsetzungsplan (zwei Claude-Instanzen mit Opus 5.5 und Kreuzprüfung)
 - `quellen/`: die 14 Fachlichen Zusammenfassungen LS 1.01 bis LS 2.06, aus denen die Fragen entstehen
 
 ## Stand

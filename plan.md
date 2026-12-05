@@ -12,7 +12,7 @@
 
 - Arbeitsort: dieses Repo `github.com/davidbasic1991/Eine-r-gegen-die-Klasse` (Ordner `quiz/`); **keine Datei im Tresor**. Fertige App zusätzlich als Artifact.
 - Quellen nur lesen: `quellen/LS 1.01 … LS 2.06 — Fachliche Zusammenfassung.html` in diesem Repo (14 Dateien; Kopie aus dem Tresor `00 Zusammenfassungen/`, gleich wie Drive-Ordner «Zusammenfassungen»).
-- Subagenten (Variante «Maximum», Davids Wahl): 14 Frage-Agenten Opus 5.5 + 1 Prüf-Agent Fable 5.2; die App baut der Hauptagent selbst.
+- Subagenten: nur Opus 5.5 (Fable nicht verfügbar). Zwei Claude-Instanzen arbeiten gleichzeitig, siehe «Arbeitsteilung».
 - Name: «Einer gegen die Klasse». Kein Name, Logo, Look oder Ton der TV-Show «1 gegen 100» / SRF.
 - Fachrichtung: Kind und MmB gemischt, fachrichtungsneutral; nur Inhalte ohne Fallbeispiel oder mit Fallbeispiel, das für beide passt.
 - Sprache: Deutsch, Schweizer «ss», Anführungszeichen «», keine Gedanken-/Geviertstriche in Fragetexten (ausser SLP-Doppelbegriffe), Sie-Form wo Anrede nötig.
@@ -20,6 +20,23 @@
 - Keine Daten von Lernenden in der Datei; keine Speicherung (kein localStorage).
 - Design: dunkles Braun (Basix), Gold-Neon, Glaskarten; Schrift `Inter, system-ui, sans-serif`; Mindestschrift Frage ≥ 2.6rem bei 1920×1080, Antworten ≥ 2rem.
 - Punkte: 100 pro ausgeschiedenem Gegner, 200 mit 2-fach-Joker. Countdown Klasse 15 s, Spickzettel 15 s.
+
+## Arbeitsteilung (Stand 5.12.2026, ersetzt die Variante «Maximum» mit Fable)
+
+Zwei Claude-Instanzen (je Opus 5.5) arbeiten gleichzeitig, jede mit eigenen Opus-Subagenten (einer pro LS):
+
+| | **Claude A** (Davids Mac) | **Claude B** (anderer Account) |
+|---|---|---|
+| Fragen | LS 1.01–1.08, 8 Subagenten, 25 Fragen | LS 2.01–2.06, 6 Subagenten, 23 Fragen |
+| App | – | `quiz/index.html` (Task 2), zuerst mit 3 Testfragen im Schema |
+| Kreuzprüfung | 1 Prüf-Subagent prüft LS 2.x → `quiz/pruefung-LS2.md` | 1 Prüf-Subagent prüft LS 1.x → `quiz/pruefung-LS1.md` |
+| Abschluss | `quiz/pruefe_fragen.py`, Befunde zu LS 1.x einarbeiten, `quiz/fragen.js` (alle 48) | Befunde zu LS 2.x einarbeiten, `fragen.js` in `index.html` einsetzen, Task 3 (Test), Artifact |
+
+**Dateihoheit (nur eigene Dateien schreiben):** A: `quiz/fragen/LS-1.*.json`, `quiz/pruefe_fragen.py`, `quiz/fragen.js`, `quiz/pruefung-LS2.md`. B: `quiz/fragen/LS-2.*.json`, `quiz/index.html`, `quiz/pruefung-LS1.md`. `plan.md` und `README.md` ändert nur A.
+
+**Ablauf über `main`:** vor jedem Push `git pull --rebase`. Fertig-Signale als Commit-Titel: `Fragen LS 1.x fertig`, `Fragen LS 2.x fertig`, `Prüfung LS 1.x fertig`, `Prüfung LS 2.x fertig`, `App bereit für Fragen`. Kreuzprüfung startet, sobald das Fertig-Signal der anderen Seite im Log steht.
+
+**Format der Prüfdatei:** Tabelle `id · Befund (ok | falsch | zweideutig | Distraktor auch richtig | nicht neutral | Quelle falsch) · Begründung mit Zitat aus der Quelle · Vorschlag`. Die Prüfseite ändert keine fremden JSON-Dateien.
 
 ---
 
@@ -56,7 +73,7 @@ Verteilung (48): je 3 aus LS 1.01, 1.02, 1.03, 1.05, 1.07, 1.08, 2.03, 2.06; je 
 
 - [ ] **Step 1: Prüfskript schreiben** (`pruefe_fragen.py`): lädt alle JSON, prüft Pflichtfelder, `richtig ∈ {A,B,C}`, 3 verschiedene Antworten, Anzahl pro LS laut Verteilung, Summe 48, kein «ß» (ausser Zitat), keine `–`/`—` im Fragetext, Buchstabenverteilung je 12–20. Gibt Fehler aus, Exit 1 bei Fehler.
 - [ ] **Step 2: Skript ohne Daten laufen lassen** → Erwartet: FAIL «0 von 48».
-- [ ] **Step 3: 14 Frage-Subagenten, einer pro LS** (Variante «Maximum», alle in einer Nachricht parallel gestartet, Modell **Opus 5.5** `claude-opus-5-5`): Jeder liest nur seine Zusammenfassung als Text (HTML→Text mit Python `-I`), schreibt `LS-x.xx.json` laut Schema und Verteilung (3 oder 4 Fragen), Quelle = Buch und Seite aus dem Absatz, fachrichtungsneutral (kein Fallbeispiel oder eines, das für Kind und MmB passt), Lehrpersonen-Ebene darf nicht als Wissen für die Frage dienen, nur Lernenden-Text. Rückgabe: Pfad der JSON-Datei und je Frage der zitierte Satz aus der Quelle, auf dem die Lösung beruht.
+- [ ] **Step 3: Frage-Subagenten, einer pro LS** (A: F01–F08, B: F09–F14, je parallel gestartet, Modell **Opus 5.5** `claude-opus-5-5`): Jeder liest nur seine Zusammenfassung als Text (HTML→Text mit Python `-I`), schreibt `LS-x.xx.json` laut Schema und Verteilung (3 oder 4 Fragen), Quelle = Buch und Seite aus dem Absatz, fachrichtungsneutral (kein Fallbeispiel oder eines, das für Kind und MmB passt), Lehrpersonen-Ebene darf nicht als Wissen für die Frage dienen, nur Lernenden-Text. Rückgabe: Pfad der JSON-Datei und je Frage der zitierte Satz aus der Quelle, auf dem die Lösung beruht.
 
   | Agent | LS | Fragen |
   |---|---|---|
@@ -75,7 +92,7 @@ Verteilung (48): je 3 aus LS 1.01, 1.02, 1.03, 1.05, 1.07, 1.08, 2.03, 2.06; je 
   | F13 | LS 2.05 | 4 |
   | F14 | LS 2.06 | 3 |
 
-- [ ] **Step 4: 1 Prüf-Subagent** (Modell **Fable 5.2** `claude-fable-5-2`, frisch gestartet, sieht nur die 14 JSON-Dateien und die 14 Quellen, nicht die Überlegungen der Frage-Agenten): prüft jede Frage auf (a) Lösung stimmt laut Quelle, (b) kein Distraktor ist ebenfalls richtig, (c) fachrichtungsneutral, (d) eindeutig formuliert, (e) Quelle/Seite stimmt. Rückgabe: Tabelle `id · Befund · Vorschlag`.
+- [ ] **Step 4: Kreuzprüfung, je 1 Prüf-Subagent** (Modell **Opus 5.5**, frisch gestartet, prüft die Fragen der **anderen** Instanz, sieht nur deren JSON-Dateien und die Quellen): prüft jede Frage auf (a) Lösung stimmt laut Quelle, (b) kein Distraktor ist ebenfalls richtig, (c) fachrichtungsneutral, (d) eindeutig formuliert, (e) Quelle/Seite stimmt. Rückgabe: Tabelle `id · Befund · Vorschlag`.
 - [ ] **Step 4b: Inhaltsprüfung durch mich**: Befunde des Prüfers einarbeiten; zusätzlich jede Frage gegen ihren Absatz (grep der Kernaussage in der Quelle); falsche/zweideutige Fragen korrigieren.
 - [ ] **Step 5: Prüfskript laufen lassen** → Erwartet: «OK 48 Fragen», Exit 0. Danach `fragen.js` zusammenführen.
 
