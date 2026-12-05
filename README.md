@@ -13,7 +13,8 @@ Eine Person spielt vorne gegen die Klasse als Gegner-Wand: 48 Multiple-Choice-Fr
 
 5.12.2026:
 - 48 Fragen fertig und kreuzgeprüft (`quiz/fragen/LS-*.json`, zusammengeführt in `quiz/fragen.js`; Prüfprotokolle `quiz/pruefung-LS1.md`, `quiz/pruefung-LS2.md`).
-- Offen: die drei nach der Kreuzprüfung neu geschriebenen Fragen 1.02-1 bis 1.02-3 sind noch nicht quergeprüft.
-- App `quiz/index.html`: Fragen einsetzen, Browsertest, Artifact (Claude B).
+- Die drei nach der Kreuzprüfung neu geschriebenen Fragen 1.02-1 bis 1.02-3 sind von Claude B quergeprüft, ok.
+- App `quiz/index.html` fertig: alle 48 Fragen eingesetzt, im Browser durchgespielt, als Artifact veröffentlicht (Claude B).
+- Ändert sich eine Frage: JSON anpassen, `fragen.js` neu erzeugen, Claude B setzt sie in `index.html` ein.
 
 Werkzeuge: `python3 -I quiz/pruefe_fragen.py` prüft alle Fragen; `python3 -I quiz/baue_fragen_js.py` erzeugt `quiz/fragen.js` neu.
