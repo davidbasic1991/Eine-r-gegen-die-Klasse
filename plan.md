@@ -27,7 +27,7 @@ Zwei Claude-Instanzen (je Opus 5.5) arbeiten gleichzeitig, jede mit eigenen Opus
 
 | | **Claude A** (Davids Mac) | **Claude B** (anderer Account) |
 |---|---|---|
-| Fragen | LS 1.01–1.08, 8 Subagenten, 25 Fragen | LS 2.01–2.06, 6 Subagenten, 23 Fragen |
+| Fragen | LS 1.01–1.08, 8 Subagenten, 26 Fragen | LS 2.01–2.06, 6 Subagenten, 22 Fragen |
 | App | – | `quiz/index.html` (Task 2), zuerst mit 3 Testfragen im Schema |
 | Kreuzprüfung | 1 Prüf-Subagent prüft LS 2.x → `quiz/pruefung-LS2.md` | 1 Prüf-Subagent prüft LS 1.x → `quiz/pruefung-LS1.md` |
 | Abschluss | `quiz/pruefe_fragen.py`, Befunde zu LS 1.x einarbeiten, `quiz/fragen.js` (alle 48) | Befunde zu LS 2.x einarbeiten, `fragen.js` in `index.html` einsetzen, Task 3 (Test), Artifact |
@@ -125,3 +125,9 @@ Verteilung (48): je 3 aus LS 1.01, 1.02, 1.03, 1.05, 1.07, 1.08, 2.03, 2.06; je 
 
 ## Selbstprüfung gegen den Auftrag
 Abschnitt 1 → Task 1 · Abschnitt 2 (Start, Wand, Ablauf 1–6) → Task 2 Steps 2–5 · Abschnitt 3 → Step 6 · Abschnitt 4 (Design, Animationen, Sounds, Toolbar) → Steps 1, 3, 4, 7, 8 · Abschnitt 5 → Task 3 Step 4.
+
+## Hinweise Claude A (5.12.2026)
+- Zählung korrigiert: LS 1.x hat 26 Fragen (3+3+3+4+3+4+3+3), LS 2.x 22 Fragen (4+4+3+4+4+3); die Anzahl pro LS gilt unverändert.
+- Prüfskript: `python3 -I quiz/pruefe_fragen.py` (alle 48) oder `--nur LS-2` (nur die eigenen Dateien; Buchstabenverteilung wird dann nicht geprüft).
+- Richtige Buchstaben LS 1.x: A 8 · B 9 · C 9. Für die Balance (je 12–20 über alle 48) braucht LS 2.x ungefähr A 8 · B 7 · C 7.
+- Fachrichtungsmarken in den Quellen: `data-bs-fr="kind|mmb"` zeigt, aus welchem Buch bzw. Kontext ein Absatz stammt; Lehrpersonen-Ebene = Elemente mit Klasse `ebenen` bzw. `ansicht-box lp`.
