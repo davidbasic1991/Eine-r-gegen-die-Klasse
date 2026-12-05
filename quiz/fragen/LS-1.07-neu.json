@@ -44,15 +44,15 @@
   {
     "id": "1.07-7",
     "ls": "LS 1.07",
-    "thema": "Gruppenaktivität",
-    "frage": "Ab wie vielen betreuten Personen spricht man laut Unterrichtsmaterial von einer Gruppenaktivität?",
+    "thema": "Grundsätze von Aktivitäten",
+    "frage": "Laut Lehrmittel ist die eigene Motivation der Fachperson für eine erfolgreiche Aktivität sehr wichtig. Warum?",
     "antworten": {
-      "A": "Ab zwei betreuten Personen",
-      "B": "Ab drei betreuten Personen",
-      "C": "Ab fünf betreuten Personen"
+      "A": "Weil hohe Erwartungen an die Gruppe den Erfolg sichern",
+      "B": "Weil die eigene Freude ebenso ansteckt wie Motivationslosigkeit",
+      "C": "Weil eine motivierte Fachperson keine Planung mehr braucht"
     },
     "richtig": "B",
-    "erklaerung": "Eine Gruppenaktivität richtet sich an mindestens drei betreute Personen mit gemeinsamer Aufgabe oder gemeinsamem Erlebnisraum. Eine Einzelaktivität ist dagegen eine 1:1-Situation ohne Peer-Gruppe.",
-    "quelle": "Unterrichtsmaterial LS 1.07, Abschnitt 1.1"
+    "erklaerung": "Die eigene Motivation ist sehr wichtig, denn die eigene Freude ist ebenso ansteckend wie die eigene Motivationslosigkeit. Weniger Erwartungsdruck hilft, dass Aktivitäten gelingen; Ruhe und Zeit sind ebenfalls wichtig.",
+    "quelle": "Careum HKB B, S. 17"
   }
 ]
