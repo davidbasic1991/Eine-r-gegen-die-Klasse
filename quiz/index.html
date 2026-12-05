@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einer gegen die Klasse</title>
+<style>
+:root{
+  --bg0:#1a110b; --bg1:#2a1b12; --bg2:#3a271a;
+  --gold:#f2c14e; --gold2:#ffd97a; --goldglow:rgba(242,193,78,.55);
+  --ink:#fbf3e4; --muted:#c9b79c; --glas:rgba(255,236,200,.07); --glasline:rgba(242,193,78,.28);
+  --gruen:#45d483; --rot:#ff5b5b; --blau:#7cc7ff;
+}
+*{box-sizing:border-box}
+html{font-size:min(.8333vw,1.4815vh)}
+body{margin:0;height:100vh;overflow:hidden;color:var(--ink);font-family:Inter,system-ui,sans-serif;
+  background:radial-gradient(ellipse at 50% -10%,#5a3a22 0%,var(--bg1) 45%,var(--bg0) 100%);}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(255,220,160,.025) 0 2px,transparent 2px 9rem),
+             radial-gradient(circle at 15% 85%,rgba(242,193,78,.10),transparent 40%),
+             radial-gradient(circle at 85% 20%,rgba(242,193,78,.08),transparent 40%);}
+button{font:inherit;color:inherit;cursor:pointer}
+input{font:inherit}
+.glas{background:var(--glas);border:1px solid var(--glasline);border-radius:1.6rem;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1rem 3rem rgba(0,0,0,.35),inset 0 1px 0 rgba(255,240,210,.08)}
+.neon{color:var(--gold2);text-shadow:0 0 .4rem var(--goldglow),0 0 1.4rem var(--goldglow)}
+
+/* Layout */
+#app{position:relative;height:100vh;display:grid;grid-template-rows:auto 1fr auto;gap:1.2rem;padding:1.4rem 2rem .6rem}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2rem}
+.titel{font-size:2.4rem;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.titel small{display:block;font-size:1.1rem;font-weight:500;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;text-shadow:none}
+.kandidat{text-align:center;padding:.7rem 2.4rem}
+.kandidat .lbl{font-size:1.05rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.kandidat .name{font-size:2.3rem;font-weight:700}
+.rechts{display:flex;justify-content:flex-end;align-items:center;gap:1.4rem}
+.punkte{padding:.6rem 2rem;text-align:right;position:relative}
+.punkte .lbl{font-size:1.05rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.punkte .wert{font-size:3.2rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.punkte .plus{position:absolute;right:1.6rem;top:-1.4rem;font-size:2.2rem;font-weight:800;color:var(--gruen);opacity:0;text-shadow:0 0 1rem rgba(69,212,131,.7)}
+.punkte .plus.zeigen{animation:plusflug 1.6s ease-out}
+@keyframes plusflug{0%{opacity:0;transform:translateY(1rem)}20%{opacity:1}100%{opacity:0;transform:translateY(-2.5rem)}}
+.rund{width:4.4rem;height:4.4rem;border-radius:50%;display:grid;place-items:center;font-size:1.9rem;border:1px solid var(--glasline);background:var(--glas)}
+.rund:hover{border-color:var(--gold)}
+
+main{display:grid;grid-template-columns:34% 1fr;gap:1.8rem;min-height:0}
+#wandbox{display:flex;flex-direction:column;padding:1.4rem;min-height:0}
+#wandkopf{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem}
+#wandkopf .t{font-size:1.4rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+#wandkopf .z{font-size:2rem;font-weight:800}
+#wand{flex:1;display:grid;gap:.5rem;align-content:center;justify-content:center;min-height:0}
+.kachel{display:grid;place-items:center;border-radius:.8rem;font-weight:800;font-variant-numeric:tabular-nums;
+  background:linear-gradient(160deg,#ffe39a,#f2b733 55%,#c98a1c);color:#3a230f;
+  box-shadow:0 0 .6rem var(--goldglow),0 0 1.6rem rgba(242,193,78,.25),inset 0 -.25rem 0 rgba(0,0,0,.18);
+  transition:transform .3s}
+.kachel.aus{background:#3b2c20;color:#6b5844;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.kachel.weg{visibility:hidden}
+.kachel.faellt{animation:faellt .9s forwards}
+@keyframes faellt{
+  0%{filter:brightness(1)}10%{filter:brightness(2.2)}18%{filter:brightness(.4)}26%{filter:brightness(1.8)}
+  34%{filter:brightness(.3)}45%{transform:scale(1)}70%{transform:scale(.55) rotate(-8deg);filter:brightness(.6)}
+  100%{transform:scale(.92);background:#3b2c20;color:#6b5844;box-shadow:none;filter:none}}
+.kachel.los{animation:losblink .25s;outline:.3rem solid #fff;transform:scale(1.15);z-index:2}
+@keyframes losblink{from{filter:brightness(2)}to{filter:brightness(1)}}
+.kachel.zieht{animation:zieht 1.1s forwards}
+@keyframes zieht{0%{transform:scale(1.2)}40%{transform:scale(1.6);filter:brightness(1.6)}100%{transform:translateY(-6rem) scale(.2);opacity:0}}
+
+#buehne{display:flex;flex-direction:column;gap:1.2rem;min-height:0}
+#frageKarte{position:relative;padding:2rem 2.4rem;min-height:15rem;display:flex;flex-direction:column;justify-content:center}
+#frageMeta{display:flex;gap:1rem;align-items:center;margin-bottom:.8rem;font-size:1.25rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.pill{border:1px solid var(--glasline);border-radius:99rem;padding:.2rem .9rem}
+.pill.gold{background:var(--gold);color:#3a230f;border-color:var(--gold);font-weight:800;box-shadow:0 0 1rem var(--goldglow)}
+#frageText{font-size:2.8rem;font-weight:700;line-height:1.25;padding-right:10rem}
+#ring{position:absolute;right:1.8rem;top:50%;transform:translateY(-50%);width:8.5rem;height:8.5rem;opacity:0;transition:opacity .4s}
+#ring.an{opacity:1}
+#ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+#ring .bahn{stroke:rgba(255,255,255,.1)}
+#ring .fort{stroke:var(--gold);filter:drop-shadow(0 0 .4rem var(--gold));transition:stroke-dashoffset 1s linear,stroke .3s}
+#ring.knapp .fort{stroke:var(--rot);filter:drop-shadow(0 0 .5rem var(--rot))}
+#ring .zahl{position:absolute;inset:0;display:grid;place-items:center;font-size:3.2rem;font-weight:800}
+#ring.knapp .zahl{color:var(--rot);animation:puls 1s infinite}
+
+#antworten{display:flex;flex-direction:column;gap:1rem}
+.antwort{position:relative;display:flex;align-items:center;gap:1.6rem;text-align:left;padding:1.2rem 1.8rem;min-height:6.2rem;
+  font-size:2.2rem;font-weight:600;opacity:0;transform:translateX(3rem);transition:opacity .5s,transform .5s,border-color .3s,background .3s,box-shadow .3s;overflow:hidden}
+.antwort.sichtbar{opacity:1;transform:none}
+.antwort .bst{flex:none;width:4.2rem;height:4.2rem;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:2.2rem;
+  border:2px solid var(--gold);color:var(--gold2);text-shadow:0 0 .5rem var(--goldglow)}
+.antwort .txt{position:relative;z-index:1;flex:1}
+.antwort .abcbalken{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,rgba(124,199,255,.22),rgba(124,199,255,.08));transition:width 1s;z-index:0}
+.antwort .abczahl{position:relative;z-index:1;font-size:1.9rem;font-weight:800;color:var(--blau);min-width:5rem;text-align:right}
+body.waehlbar .antwort.sichtbar:hover{border-color:var(--gold);box-shadow:0 0 1.4rem var(--goldglow)}
+.antwort.gewaehlt{border-color:var(--gold);background:rgba(242,193,78,.18);box-shadow:0 0 2rem var(--goldglow)}
+.antwort.gewaehlt.pulsiert{animation:einlog 0.5s infinite alternate}
+@keyframes einlog{from{box-shadow:0 0 .8rem var(--goldglow)}to{box-shadow:0 0 3rem var(--gold);background:rgba(242,193,78,.32)}}
+.antwort.richtig{border-color:var(--gruen);background:rgba(69,212,131,.22);box-shadow:0 0 2.4rem rgba(69,212,131,.6)}
+.antwort.richtig .bst{border-color:var(--gruen);color:#d7ffe8;text-shadow:0 0 .5rem var(--gruen)}
+.antwort.falsch{border-color:var(--rot);background:rgba(255,91,91,.2);box-shadow:0 0 2.4rem rgba(255,91,91,.5)}
+.antwort.falsch .bst{border-color:var(--rot);color:#ffe0e0}
+.antwort.gedimmt{opacity:.38}
+body:not(.waehlbar) .antwort{cursor:default}
+
+#erklaerung{padding:1.2rem 1.8rem;font-size:1.75rem;line-height:1.4;display:none}
+#erklaerung.an{display:block;animation:rein .5s}
+#erklaerung .q{display:block;margin-top:.5rem;font-size:1.3rem;color:var(--muted)}
+@keyframes rein{from{opacity:0;transform:translateY(1rem)}to{opacity:1;transform:none}}
+
+#leiste{margin-top:auto;display:flex;gap:1rem;align-items:stretch}
+.joker{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;padding:.8rem .6rem;min-height:6.2rem;
+  font-size:1.5rem;font-weight:700;border-radius:1.2rem;transition:all .25s}
+.joker .ico{font-size:2.1rem;line-height:1}
+.joker .anz{font-size:1.05rem;color:var(--muted);font-weight:500}
+.joker:not(:disabled):hover{border-color:var(--gold);box-shadow:0 0 1.4rem var(--goldglow)}
+.joker:disabled{opacity:.3;filter:grayscale(1);cursor:default}
+.joker.verbraucht{opacity:.22;filter:grayscale(1);text-decoration:line-through}
+.joker.aktiv{border-color:var(--gold);background:rgba(242,193,78,.25);box-shadow:0 0 2rem var(--goldglow);opacity:1;filter:none}
+#aktion{flex:1.4;font-size:1.9rem;font-weight:800;border-radius:1.2rem;border:0;color:#3a230f;
+  background:linear-gradient(160deg,#ffe39a,#f2b733);box-shadow:0 0 1.4rem var(--goldglow)}
+#aktion:disabled{opacity:.25;box-shadow:none;cursor:default}
+
+#toolbar{display:flex;justify-content:center;gap:.6rem;opacity:.35;transition:opacity .3s}
+#toolbar:hover{opacity:1}
+#toolbar button{background:transparent;border:1px solid rgba(255,236,200,.18);border-radius:99rem;padding:.35rem 1.1rem;font-size:1.05rem;color:var(--muted)}
+#toolbar button:hover{color:var(--ink);border-color:var(--gold)}
+#toolbar kbd{font-family:inherit;font-size:.9rem;opacity:.7;margin-left:.3rem}
+
+/* Overlays */
+.overlay{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:rgba(20,12,6,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.overlay.an{display:grid;animation:einblenden .3s}
+@keyframes einblenden{from{opacity:0}to{opacity:1}}
+.dialog{width:min(62rem,90vw);padding:2.6rem 3rem;text-align:center;background:rgba(58,39,26,.82)}
+.dialog h2{margin:0 0 1rem;font-size:3.2rem;font-weight:800}
+.dialog p{font-size:1.8rem;line-height:1.4;margin:.6rem 0 1.4rem;color:var(--ink)}
+.dialog .klein{font-size:1.35rem;color:var(--muted)}
+.knoepfe{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.btn{padding:1rem 2.4rem;font-size:1.8rem;font-weight:700;border-radius:99rem;border:1px solid var(--glasline);background:var(--glas)}
+.btn:hover{border-color:var(--gold);box-shadow:0 0 1.2rem var(--goldglow)}
+.btn.haupt{border:0;color:#3a230f;background:linear-gradient(160deg,#ffe39a,#f2b733);box-shadow:0 0 1.4rem var(--goldglow)}
+.feld{display:flex;flex-direction:column;gap:.5rem;text-align:left;margin:1.2rem 0}
+.feld label{font-size:1.4rem;color:var(--muted)}
+.feld input[type=text],.feld input[type=number],.zahl{padding:.9rem 1.2rem;font-size:2rem;border-radius:1rem;border:1px solid var(--glasline);background:rgba(0,0,0,.25);color:var(--ink)}
+.feld input:focus,.zahl:focus{outline:2px solid var(--gold)}
+.reihe{display:flex;gap:1.4rem;align-items:center}
+input[type=range]{flex:1;accent-color:var(--gold);height:2.4rem}
+.zahl{width:9rem;text-align:center;font-weight:800}
+#startDialog h1{font-size:5.4rem;margin:0 0 .4rem;font-weight:800;letter-spacing:.01em}
+#startDialog .unter{font-size:1.6rem;color:var(--muted);margin-bottom:2rem}
+.gross{font-size:7rem;font-weight:800;margin:.4rem 0}
+#modalBst{display:inline-grid;place-items:center;width:7rem;height:7rem;border-radius:50%;border:3px solid var(--gold);font-size:4rem;font-weight:800;margin:.4rem 0 1rem}
+.abcfelder{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin:1.4rem 0}
+.abcfelder label{display:flex;flex-direction:column;gap:.5rem;align-items:center;font-size:2.4rem;font-weight:800;color:var(--gold2)}
+.abcfelder .zahl{width:100%}
+#spickZahl{font-size:12rem;font-weight:800;line-height:1}
+#losrad{position:relative;width:24rem;height:24rem;margin:1rem auto 1.4rem}
+#losrad .scheibe{position:absolute;inset:0;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,#f2b733 0 15deg,#7a4e24 15deg 30deg);box-shadow:0 0 2.4rem var(--goldglow)}
+#losrad .scheibe.dreht{animation:drehen 3.2s cubic-bezier(.15,.7,.2,1) forwards}
+@keyframes drehen{to{transform:rotate(1800deg)}}
+#losrad .mitte{position:absolute;inset:3.2rem;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#4a311f,#2a1b12);border:2px solid var(--gold);font-size:7rem;font-weight:800}
+#losrad .zeiger{position:absolute;left:50%;top:-1.2rem;transform:translateX(-50%);width:0;height:0;border-left:1.2rem solid transparent;border-right:1.2rem solid transparent;border-top:2.4rem solid #fff;filter:drop-shadow(0 0 .4rem #fff)}
+#uebersicht .dialog{width:min(110rem,94vw);max-height:88vh;display:flex;flex-direction:column;text-align:left}
+#uebersicht .scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:1.3rem}
+th,td{padding:.6rem .8rem;border-bottom:1px solid rgba(255,236,200,.1);vertical-align:top}
+th{position:sticky;top:0;background:#3a271a;text-align:left;color:var(--muted);font-weight:600}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:rgba(242,193,78,.12)}
+tr.gespielt td{opacity:.5}
+#konfetti{position:fixed;inset:0;z-index:60;pointer-events:none}
+@keyframes puls{50%{transform:scale(1.08)}}
+.hinweis{font-size:1.3rem;color:var(--muted)}
+.toast{position:fixed;left:50%;top:1.4rem;transform:translateX(-50%);z-index:70;padding:.8rem 1.8rem;font-size:1.5rem;display:none}
+.toast.an{display:block;animation:rein .3s}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="titel neon">Einer gegen die Klasse<small>Repetition BKU 1 · LS 1.01 bis 2.06</small></div>
+    <div class="kandidat glas"><div class="lbl">Am Pult</div><div class="name" id="kandidatName">…</div></div>
+    <div class="rechts">
+      <div class="punkte glas"><div class="lbl">Punkte</div><div class="wert neon" id="punkte">0</div><div class="plus" id="plus"></div></div>
+      <button class="rund" id="muteBtn" title="Ton an/aus (M)" aria-label="Ton an oder aus">🔊</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="wandbox" class="glas" aria-label="Gegner-Wand">
+      <div id="wandkopf"><span class="t">Die Klasse</span><span class="z neon" id="wandZahl">0 / 0</span></div>
+      <div id="wand"></div>
+    </section>
+
+    <section id="buehne">
+      <div id="frageKarte" class="glas">
+        <div id="frageMeta"><span class="pill" id="metaLs">LS</span><span id="metaThema"></span><span class="pill gold" id="metaDoppel" hidden>2-fach</span><span class="pill" id="metaNr"></span></div>
+        <div id="frageText"></div>
+        <div id="ring"><svg viewBox="0 0 100 100"><circle class="bahn" cx="50" cy="50" r="44" fill="none" stroke-width="8"/><circle class="fort" id="ringFort" cx="50" cy="50" r="44" fill="none" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0"/></svg><div class="zahl" id="ringZahl">15</div></div>
+      </div>
+      <div id="antworten">
+        <button class="antwort glas" data-b="A"><span class="bst">A</span><span class="abcbalken"></span><span class="txt"></span><span class="abczahl"></span></button>
+        <button class="antwort glas" data-b="B"><span class="bst">B</span><span class="abcbalken"></span><span class="txt"></span><span class="abczahl"></span></button>
+        <button class="antwort glas" data-b="C"><span class="bst">C</span><span class="abcbalken"></span><span class="txt"></span><span class="abczahl"></span></button>
+      </div>
+      <div id="erklaerung" class="glas"><span id="erklText"></span><span class="q" id="erklQuelle"></span></div>
+      <div id="leiste">
+        <button class="joker glas" id="jDoppel" title="Punkte dieser Runde zählen doppelt (vor dem Einloggen)"><span class="ico">×2</span>2-fach<span class="anz"></span></button>
+        <button class="joker glas" id="jAbc" title="Die Klasse zeigt, wie sie gewählt hat (Runde ohne Punkte)"><span class="ico">📊</span>ABC<span class="anz"></span></button>
+        <button class="joker glas" id="jSkip" title="Frage überspringen (Punktestand wird halbiert)"><span class="ico">⏭</span>Überspringen<span class="anz"></span></button>
+        <button class="joker glas" id="jSpick" title="15 Sekunden Spickzettel"><span class="ico">📝</span>Spickzettel<span class="anz"></span></button>
+        <button id="aktion"></button>
+      </div>
+    </section>
+  </main>
+
+  <nav id="toolbar" aria-label="Steuerung für die Lehrperson">
+    <button id="tNext">Nächste Frage<kbd>N</kbd></button>
+    <button id="tJoker">Joker zurücksetzen</button>
+    <button id="tNeu">Neues Spiel</button>
+    <button id="tListe">Fragen-Übersicht</button>
+  </nav>
+</div>
+
+<!-- Overlays -->
+<div class="overlay an" id="ovStart"><div class="dialog glas" id="startDialog">
+  <h1 class="neon">Einer gegen die Klasse</h1>
+  <div class="unter">Eine Person am Pult, die ganze Klasse als Gegner-Wand</div>
+  <div class="feld"><label for="inName">Name der Person am Pult</label><input type="text" id="inName" maxlength="30" placeholder="z. B. Alex" autocomplete="off"></div>
+  <div class="feld"><label for="inGegner">Anzahl Gegner (1 bis 100)</label>
+    <div class="reihe"><input type="range" id="inGegnerR" min="1" max="100" value="20"><input type="number" class="zahl" id="inGegner" min="1" max="100" value="20"></div></div>
+  <div class="knoepfe"><button class="btn haupt" id="startBtn">Spiel starten</button></div>
+  <p class="klein" id="startInfo"></p>
+</div></div>
+
+<div class="overlay" id="ovBestaetigen"><div class="dialog glas">
+  <h2>Wirklich einloggen?</h2>
+  <div id="modalBst" class="neon">A</div>
+  <p id="modalText"></p>
+  <div class="knoepfe"><button class="btn" id="neinBtn">Nein, zurück</button><button class="btn haupt" id="jaBtn">Ja, einloggen</button></div>
+</div></div>
+
+<div class="overlay" id="ovEingabe"><div class="dialog glas">
+  <h2 id="eingabeTitel">Wie viele Gegner lagen falsch?</h2>
+  <p class="klein" id="eingabeInfo"></p>
+  <div class="reihe"><input type="range" id="slider" min="0" max="20" value="0"><input type="number" class="zahl" id="sliderZahl" min="0" max="20" value="0"></div>
+  <div class="knoepfe"><button class="btn haupt" id="ausscheidenBtn">Ausscheiden lassen</button></div>
+</div></div>
+
+<div class="overlay" id="ovEntscheid"><div class="dialog glas">
+  <h2 class="neon" id="entscheidTitel">Stark!</h2>
+  <p id="entscheidText"></p>
+  <div class="knoepfe"><button class="btn" id="sichernBtn">Punkte sichern &amp; aussteigen</button><button class="btn haupt" id="weiterBtn">Weiterspielen</button></div>
+</div></div>
+
+<div class="overlay" id="ovGameover"><div class="dialog glas">
+  <h2 style="color:var(--rot)">Game over</h2>
+  <p id="gameoverText"></p>
+  <div class="knoepfe" id="gameoverKnoepfe"></div>
+</div></div>
+
+<div class="overlay" id="ovAuslosung"><div class="dialog glas">
+  <h2 class="neon">Auslosung</h2>
+  <p class="klein">Wer kommt als Nächstes ans Pult?</p>
+  <div id="losrad"><div class="scheibe" id="losScheibe"></div><div class="zeiger"></div><div class="mitte neon" id="losZahl">?</div></div>
+  <div id="losNach" hidden>
+    <div class="feld"><label for="losName">Name (freiwillig)</label><input type="text" id="losName" maxlength="30" autocomplete="off"></div>
+    <div class="knoepfe"><button class="btn haupt" id="losStart">Los geht's</button></div>
+  </div>
+</div></div>
+
+<div class="overlay" id="ovSieg"><div class="dialog glas">
+  <h2 class="neon">Sieg gegen die Klasse!</h2>
+  <p id="siegText"></p>
+  <div class="gross neon" id="siegPunkte">0</div>
+  <div class="knoepfe"><button class="btn haupt" data-neu>Neues Spiel</button></div>
+</div></div>
+
+<div class="overlay" id="ovGesichert"><div class="dialog glas">
+  <h2 class="neon">Punkte gesichert</h2>
+  <p id="gesichertText"></p>
+  <div class="gross neon" id="gesichertPunkte">0</div>
+  <div class="knoepfe" id="gesichertKnoepfe"></div>
+</div></div>
+
+<div class="overlay" id="ovAbc"><div class="dialog glas">
+  <h2>ABC-Joker</h2>
+  <p class="klein">Wie viele aus der Klasse haben A, B oder C gewählt? Diese Runde gibt keine Punkte.</p>
+  <div class="abcfelder">
+    <label>A<input type="number" class="zahl" id="abcA" min="0" value="0"></label>
+    <label>B<input type="number" class="zahl" id="abcB" min="0" value="0"></label>
+    <label>C<input type="number" class="zahl" id="abcC" min="0" value="0"></label>
+  </div>
+  <div class="knoepfe"><button class="btn" data-zu>Abbrechen</button><button class="btn haupt" id="abcOk">Anzeigen</button></div>
+</div></div>
+
+<div class="overlay" id="ovSpick"><div class="dialog glas">
+  <h2>Spickzettel</h2>
+  <div id="spickZahl" class="neon">15</div>
+  <p class="klein">Sekunden für einen Blick in die Unterlagen</p>
+  <div class="knoepfe"><button class="btn" data-zu>Fertig</button></div>
+</div></div>
+
+<div class="overlay" id="uebersicht"><div class="dialog glas">
+  <h2>Fragen-Übersicht</h2>
+  <p class="klein">Klick auf eine Zeile springt zu dieser Frage. Nur für die Lehrperson: Die Lösungen sind sichtbar.</p>
+  <div class="scroll"><table><thead><tr><th>Nr.</th><th>LS</th><th>Frage</th><th>Lösung</th></tr></thead><tbody id="listeBody"></tbody></table></div>
+  <div class="knoepfe"><button class="btn" data-zu>Schliessen</button></div>
+</div></div>
+
+<div class="toast glas" id="toast"></div>
+<canvas id="konfetti"></canvas>
+
+<script>
+/* FRAGEN-START: Dieser Block wird durch quiz/fragen.js ersetzt. */
+const FRAGEN = [
+  {
+    id: "test-1",
+    ls: "LS Test",
+    thema: "Testfrage",
+    frage: "Wie viele Antworten hat jede Frage in diesem Quiz?",
+    antworten: { A: "Zwei", B: "Drei", C: "Vier" },
+    richtig: "B",
+    erklaerung: "Jede Frage hat genau die Antworten A, B und C. Das ist eine Testfrage.",
+    quelle: "Testdaten, S. 1"
+  },
+  {
+    id: "test-2",
+    ls: "LS Test",
+    thema: "Testfrage",
+    frage: "Wie viele Sekunden hat die Klasse, um sich zu entscheiden?",
+    antworten: { A: "15 Sekunden", B: "30 Sekunden", C: "60 Sekunden" },
+    richtig: "A",
+    erklaerung: "Der Countdown für die Klasse dauert 15 Sekunden. Das ist eine Testfrage.",
+    quelle: "Testdaten, S. 2"
+  },
+  {
+    id: "test-3",
+    ls: "LS Test",
+    thema: "Testfrage",
+    frage: "Wie viele Punkte gibt ein ausgeschiedener Gegner mit dem 2-fach-Joker?",
+    antworten: { A: "50 Punkte", B: "100 Punkte", C: "200 Punkte" },
+    richtig: "C",
+    erklaerung: "Normal gibt es 100 Punkte pro Gegner, mit dem 2-fach-Joker 200. Das ist eine Testfrage.",
+    quelle: "Testdaten, S. 3"
+  }
+];
+/* FRAGEN-ENDE */
+</script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const COUNTDOWN = 15, SPICK = 15;
+const JOKER_START = {doppel:1, abc:1, skip:2, spick:1};
+
+const state = {
+  phase:"start", kandidat:"", gegnerTotal:20, gegner:[], punkte:0, rundenpunkte:0,
+  frageIdx:-1, reihenfolge:[], joker:{...JOKER_START}, doppelAktiv:false, abcAktiv:false,
+  gewaehlt:null, mute:false, uebersprungen:false, gespielt:new Set(), frageNr:0
+};
+let timer=null, spickTimer=null, staffelTimers=[];
+
+/* ---------- Ton ---------- */
+let ac=null;
+function audio(){ if(!ac){ try{ ac=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){ return null; } } if(ac.state==="suspended") ac.resume(); return ac; }
+function ton(f,dauer,typ="sine",vol=.18,start=0,ziel=null){
+  if(state.mute) return; const c=audio(); if(!c) return;
+  const t=c.currentTime+start, o=c.createOscillator(), g=c.createGain();
+  o.type=typ; o.frequency.setValueAtTime(f,t); if(ziel) o.frequency.exponentialRampToValueAtTime(ziel,t+dauer);
+  g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(vol,t+.015); g.gain.exponentialRampToValueAtTime(.0001,t+dauer);
+  o.connect(g).connect(c.destination); o.start(t); o.stop(t+dauer+.05);
+}
+const SOUND = {
+  spannung(rest){ const hoch=rest<=5; ton(hoch?110:82,.18,"sine",.35); ton(hoch?110:82,.14,"sine",.22,.22); if(hoch) ton(880,.08,"square",.04,.0); },
+  einloggen(){ ton(220,.5,"sawtooth",.08,0,660); ton(660,.25,"triangle",.15,.45); },
+  richtig(){ [523,659,784,1047].forEach((f,i)=>ton(f,.35,"triangle",.2,i*.11)); },
+  falsch(){ ton(392,.9,"sawtooth",.12,0,98); ton(196,.9,"square",.05,.05,70); },
+  knack(){ if(state.mute) return; const c=audio(); if(!c) return; const n=c.sampleRate*.06, b=c.createBuffer(1,n,c.sampleRate), d=b.getChannelData(0);
+    for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,4); const s=c.createBufferSource(), g=c.createGain(); g.gain.value=.35; s.buffer=b; s.connect(g).connect(c.destination); s.start(); },
+  joker(){ ton(660,.12,"triangle",.15); ton(990,.18,"triangle",.15,.1); },
+  los(){ ton(1200,.03,"square",.05); },
+  sieg(){ [523,659,784,1047,784,1047,1319].forEach((f,i)=>ton(f,.4,"triangle",.2,i*.13)); }
+};
+
+/* ---------- Hilfen ---------- */
+function mischen(a){ a=[...a]; for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function aktive(){ return state.gegner.filter(g=>g.aktiv); }
+function zeige(id){ $("#"+id).classList.add("an"); }
+function verberge(id){ $("#"+id).classList.remove("an"); }
+function alleOverlaysZu(){ $$(".overlay").forEach(o=>o.classList.remove("an")); }
+function toast(t){ const e=$("#toast"); e.textContent=t; e.classList.add("an"); clearTimeout(toast.t); toast.t=setTimeout(()=>e.classList.remove("an"),2200); }
+function stopTimer(){ clearInterval(timer); timer=null; }
+function stopStaffel(){ staffelTimers.forEach(clearTimeout); staffelTimers=[]; }
+function warte(ms){ return new Promise(r=>staffelTimers.push(setTimeout(r,ms))); }
+
+let punkteAnim=null;
+function setzePunkte(neu, plus){
+  const el=$("#punkte"), alt=Number(el.dataset.v||0); state.punkte=neu; el.dataset.v=neu;
+  cancelAnimationFrame(punkteAnim); const t0=performance.now(), d=900;
+  const schritt=t=>{ const p=Math.min(1,(t-t0)/d), e=1-Math.pow(1-p,3); el.textContent=Math.round(alt+(neu-alt)*e).toLocaleString("de-CH"); if(p<1) punkteAnim=requestAnimationFrame(schritt); };
+  punkteAnim=requestAnimationFrame(schritt);
+  if(plus){ const p=$("#plus"); p.textContent=plus; p.style.color=plus.startsWith("+")?"var(--gruen)":"var(--rot)"; p.classList.remove("zeigen"); void p.offsetWidth; p.classList.add("zeigen"); }
+}
+
+/* ---------- Gegner-Wand ---------- */
+function baueWand(){
+  const w=$("#wand"); w.innerHTML="";
+  state.gegner.forEach(g=>{ const k=document.createElement("div"); k.className="kachel"+(g.aktiv?"":(g.weg?" weg":" aus")); k.textContent=g.nr; k.id="k"+g.nr; w.appendChild(k); });
+  layoutWand(); zaehleWand();
+}
+function layoutWand(){
+  const w=$("#wand"), n=state.gegner.length; if(!n) return;
+  const box=w.getBoundingClientRect(), gap=parseFloat(getComputedStyle(w).gap)||6;
+  let best={s:0,c:1};
+  for(let c=1;c<=n;c++){ const r=Math.ceil(n/c); const s=Math.min((box.width-gap*(c-1))/c,(box.height-gap*(r-1))/r); if(s>best.s) best={s,c}; }
+  const s=Math.floor(Math.min(best.s, box.height*.4));
+  w.style.gridTemplateColumns=`repeat(${best.c},${s}px)`; w.style.gridAutoRows=s+"px";
+  $$(".kachel").forEach(k=>k.style.fontSize=Math.max(10,s*.42)+"px");
+}
+function zaehleWand(){ $("#wandZahl").textContent=`${aktive().length} / ${state.gegnerTotal}`; }
+window.addEventListener("resize",layoutWand);
+
+/* ---------- Joker-Leiste ---------- */
+function jokerAnzeigen(){
+  const vorWahl=["frage","countdown","wahl"].includes(state.phase);
+  const def=[["jDoppel","doppel"],["jAbc","abc"],["jSkip","skip"],["jSpick","spick"]];
+  def.forEach(([id,k])=>{ const b=$("#"+id), n=state.joker[k];
+    b.querySelector(".anz").textContent=n>0?(n===1?"1 übrig":n+" übrig"):"verbraucht";
+    b.classList.toggle("verbraucht",n<=0 && !(k==="doppel"&&state.doppelAktiv) && !(k==="abc"&&state.abcAktiv));
+    let ok=vorWahl && n>0;
+    if(k==="doppel" && state.abcAktiv) ok=false;
+    if(k==="abc" && state.doppelAktiv) ok=false;
+    b.disabled=!ok;
+  });
+  $("#jDoppel").classList.toggle("aktiv",state.doppelAktiv);
+  $("#jAbc").classList.toggle("aktiv",state.abcAktiv);
+  $("#metaDoppel").hidden=!state.doppelAktiv;
+}
+function aktionKnopf(text,fn){ const a=$("#aktion"); a.textContent=text||""; a.disabled=!fn; a.onclick=fn||null; }
+
+/* ---------- Spielstart ---------- */
+function neuesSpiel(){
+  stopTimer(); stopStaffel(); clearInterval(spickTimer); alleOverlaysZu(); stoppeKonfetti();
+  state.phase="start"; zeige("ovStart"); $("#inName").value=""; $("#inName").focus();
+  $("#startInfo").textContent=`${FRAGEN.length} Fragen geladen.`;
+}
+function spielStarten(){
+  const n=Math.max(1,Math.min(100,parseInt($("#inGegner").value,10)||20));
+  state.gegnerTotal=n; state.gegner=Array.from({length:n},(_,i)=>({nr:i+1,aktiv:true,weg:false}));
+  state.kandidat=$("#inName").value.trim()||"Person am Pult";
+  state.joker={...JOKER_START}; state.reihenfolge=mischen(FRAGEN.map((_,i)=>i)); state.frageIdx=-1; state.gespielt=new Set(); state.frageNr=0;
+  $("#punkte").dataset.v=0; setzePunkte(0);
+  $("#kandidatName").textContent=state.kandidat;
+  verberge("ovStart"); audio(); baueWand(); naechsteFrage();
+}
+
+/* ---------- Runde ---------- */
+function frage(){ return FRAGEN[state.reihenfolge[state.frageIdx]]; }
+function naechsteFrage(spezialIdx){
+  stopTimer(); stopStaffel(); alleOverlaysZu();
+  if(!FRAGEN.length){ toast("Keine Fragen geladen."); return; }
+  if(spezialIdx!==undefined){
+    const pos=state.reihenfolge.indexOf(spezialIdx); state.reihenfolge.splice(pos,1);
+    if(pos<=state.frageIdx) state.frageIdx--;
+    state.frageIdx=Math.max(0,Math.min(state.frageIdx+1,state.reihenfolge.length)); state.reihenfolge.splice(state.frageIdx,0,spezialIdx);
+  } else {
+    state.frageIdx++;
+    if(state.frageIdx>=state.reihenfolge.length){ state.reihenfolge=mischen(FRAGEN.map((_,i)=>i)); state.frageIdx=0; toast("Alle Fragen gespielt, es geht von vorne los."); }
+  }
+  state.frageNr++;
+  Object.assign(state,{phase:"frage",doppelAktiv:false,abcAktiv:false,gewaehlt:null,rundenpunkte:0,uebersprungen:false});
+  const f=frage(); state.gespielt.add(state.reihenfolge[state.frageIdx]);
+  $("#metaLs").textContent=f.ls; $("#metaThema").textContent=f.thema||""; $("#metaNr").textContent="Frage "+state.frageNr;
+  $("#frageText").textContent=f.frage;
+  $("#erklaerung").classList.remove("an");
+  $$(".antwort").forEach(a=>{ a.className="antwort glas"; a.querySelector(".txt").textContent=f.antworten[a.dataset.b]; a.querySelector(".abcbalken").style.width="0"; a.querySelector(".abczahl").textContent=""; });
+  $("#ring").classList.remove("an","knapp"); $("#ringFort").style.transition="none"; $("#ringFort").style.strokeDashoffset=0; $("#ringZahl").textContent=COUNTDOWN;
+  document.body.classList.remove("waehlbar");
+  jokerAnzeigen(); aktionKnopf("Countdown überspringen",()=>{ if(state.phase==="frage"){ stopStaffel(); $$(".antwort").forEach(a=>a.classList.add("sichtbar")); } wahlFreigeben(); });
+  $("#frageText").animate([{opacity:0,transform:"translateY(1rem)"},{opacity:1,transform:"none"}],{duration:600,easing:"ease-out"});
+  ["A","B","C"].forEach((b,i)=>staffelTimers.push(setTimeout(()=>{ $(`.antwort[data-b="${b}"]`).classList.add("sichtbar"); ton(440+i*110,.12,"triangle",.08); },1200+i*900)));
+  staffelTimers.push(setTimeout(countdownStarten,1200+3*900));
+}
+function countdownStarten(){
+  if(state.phase!=="frage") return;
+  state.phase="countdown"; jokerAnzeigen();
+  const ring=$("#ring"), fort=$("#ringFort"), U=276.46; ring.classList.add("an");
+  let rest=COUNTDOWN; $("#ringZahl").textContent=rest;
+  requestAnimationFrame(()=>{ fort.style.transition="stroke-dashoffset 1s linear, stroke .3s"; });
+  SOUND.spannung(rest);
+  timer=setInterval(()=>{
+    rest--; $("#ringZahl").textContent=Math.max(0,rest); fort.style.strokeDashoffset=U*(1-rest/COUNTDOWN);
+    ring.classList.toggle("knapp",rest<=5);
+    if(rest>0) SOUND.spannung(rest);
+    else { stopTimer(); ton(196,.6,"square",.1); wahlFreigeben(); }
+  },1000);
+}
+function wahlFreigeben(){
+  stopTimer(); if(!["frage","countdown"].includes(state.phase)) return;
+  state.phase="wahl"; $("#ringZahl").textContent="0"; $("#ringFort").style.strokeDashoffset=276.46;
+  document.body.classList.add("waehlbar"); jokerAnzeigen();
+  aktionKnopf("Antwort antippen und einloggen",null);
+}
+function antwortKlick(b){
+  if(state.phase!=="wahl") return;
+  state.gewaehlt=b; $$(".antwort").forEach(a=>a.classList.toggle("gewaehlt",a.dataset.b===b));
+  $("#modalBst").textContent=b; $("#modalText").textContent=frage().antworten[b];
+  state.phase="bestaetigen"; zeige("ovBestaetigen"); $("#jaBtn").focus();
+}
+function einloggenAbbrechen(){ verberge("ovBestaetigen"); state.phase="wahl"; state.gewaehlt=null; $$(".antwort").forEach(a=>a.classList.remove("gewaehlt")); jokerAnzeigen(); }
+async function einloggen(){
+  verberge("ovBestaetigen"); state.phase="aufloesung"; document.body.classList.remove("waehlbar"); jokerAnzeigen(); aktionKnopf("",null);
+  const el=$(`.antwort[data-b="${state.gewaehlt}"]`); el.classList.add("pulsiert"); SOUND.einloggen();
+  await warte(2400); el.classList.remove("pulsiert"); aufloesen();
+}
+function aufloesen(){
+  const f=frage(), ok=state.gewaehlt===f.richtig;
+  $$(".antwort").forEach(a=>{ const b=a.dataset.b; a.classList.remove("gewaehlt");
+    if(b===f.richtig) a.classList.add("richtig"); else if(b===state.gewaehlt) a.classList.add("falsch"); else a.classList.add("gedimmt"); });
+  if(state.uebersprungen) {} else if(ok) SOUND.richtig(); else SOUND.falsch();
+  $("#erklText").textContent=f.erklaerung; $("#erklQuelle").textContent="Quelle: "+f.quelle; $("#erklaerung").classList.add("an");
+  aktionKnopf("Weiter zur Klasse",eingabeOeffnen);
+}
+function eingabeOeffnen(){
+  const n=aktive().length; state.phase="eingabe";
+  const s=$("#slider"), z=$("#sliderZahl"); s.max=z.max=n;
+  let vor=0;
+  if(state.abcWerte){ const f=frage(); vor=["A","B","C"].filter(b=>b!==f.richtig).reduce((a,b)=>a+state.abcWerte[b],0); }
+  vor=Math.min(n,vor); s.value=z.value=vor;
+  const f=frage(), ok=state.gewaehlt===f.richtig;
+  $("#eingabeTitel").textContent="Wie viele Gegner lagen falsch?";
+  $("#eingabeInfo").textContent=`Richtig war ${f.richtig}. Noch ${n} Gegner im Spiel. `+
+    (state.uebersprungen?"Frage übersprungen: keine Punkte in dieser Runde."
+     : ok?(state.abcAktiv?"ABC-Joker: Diese Runde zählt keine Punkte.":`Pro ausgeschiedenem Gegner gibt es ${state.doppelAktiv?200:100} Punkte.`)
+     : "Die falschen Gegner scheiden trotzdem aus.");
+  zeige("ovEingabe"); z.focus(); z.select();
+}
+async function ausscheiden(){
+  const n=Math.max(0,Math.min(aktive().length,parseInt($("#sliderZahl").value,10)||0));
+  verberge("ovEingabe"); state.phase="ausscheiden"; aktionKnopf("",null);
+  const opfer=mischen(aktive()).slice(0,n), stag=Math.min(280,2600/Math.max(1,n));
+  opfer.forEach((g,i)=>staffelTimers.push(setTimeout(()=>{ g.aktiv=false; const k=$("#k"+g.nr); k.classList.add("faellt"); SOUND.knack(); zaehleWand();
+    staffelTimers.push(setTimeout(()=>{ k.classList.remove("faellt"); k.classList.add("aus"); },900)); },i*stag)));
+  await warte(n*stag+1000);
+  const f=frage(), ok=state.gewaehlt===f.richtig;
+  if(state.uebersprungen){ const neu=Math.floor(state.punkte/2); setzePunkte(neu, neu<state.punkte?"halbiert":""); }
+  else if(ok){ const p=state.abcAktiv?0:n*(state.doppelAktiv?200:100); state.rundenpunkte=p; if(p) setzePunkte(state.punkte+p,"+"+p.toLocaleString("de-CH")); }
+  await warte(700);
+  if(!state.uebersprungen && !ok) return gameOver();
+  if(aktive().length===0) return sieg();
+  entscheid();
+}
+function entscheid(){
+  state.phase="entscheid";
+  const r=state.rundenpunkte;
+  $("#entscheidTitel").textContent=state.uebersprungen?"Frage übersprungen":"Richtig!";
+  $("#entscheidText").textContent=(state.uebersprungen?"Der Punktestand wurde halbiert. ":r?`Diese Runde: +${r.toLocaleString("de-CH")} Punkte. `:"Diese Runde gab keine Punkte. ")+
+    `Stand: ${state.punkte.toLocaleString("de-CH")} Punkte, noch ${aktive().length} Gegner. Sichern oder weiterspielen?`;
+  zeige("ovEntscheid");
+}
+function gameOver(){
+  state.phase="gameover"; const verloren=state.punkte; setzePunkte(0, verloren?"−"+verloren.toLocaleString("de-CH"):"");
+  const n=aktive().length;
+  $("#gameoverText").textContent=`Falsch eingeloggt. ${verloren?verloren.toLocaleString("de-CH")+" Punkte verfallen. ":""}`+(n?`Aus den ${n} verbliebenen Gegnern wird die nächste Person ausgelost.`:"Es ist niemand mehr in der Klasse übrig.");
+  const k=$("#gameoverKnoepfe"); k.innerHTML="";
+  k.appendChild(knopf(n?"Auslosen":"Neues Spiel",n?auslosung:neuesSpiel,true));
+  zeige("ovGameover");
+}
+function knopf(t,fn,haupt){ const b=document.createElement("button"); b.className="btn"+(haupt?" haupt":""); b.textContent=t; b.onclick=fn; return b; }
+
+/* ---------- Auslosung ---------- */
+let losNr=null;
+async function auslosung(){
+  alleOverlaysZu(); state.phase="auslosung"; zeige("ovAuslosung");
+  $("#losNach").hidden=true; $("#losZahl").textContent="?";
+  const pool=aktive(); losNr=pool[Math.floor(Math.random()*pool.length)].nr;
+  const sch=$("#losScheibe"); sch.classList.remove("dreht"); void sch.offsetWidth; sch.classList.add("dreht");
+  let d=50, t=0;
+  while(t<3000){ const g=pool[Math.floor(Math.random()*pool.length)]; $("#losZahl").textContent=g.nr; markiereLos(g.nr); SOUND.los(); await warte(d); t+=d; d*=1.12; }
+  $("#losZahl").textContent=losNr; markiereLos(losNr); ton(880,.4,"triangle",.2); ton(1320,.5,"triangle",.15,.15);
+  $("#losName").value=""; $("#losName").placeholder="Gegner Nr. "+losNr; $("#losNach").hidden=false; $("#losName").focus();
+}
+function markiereLos(nr){ $$(".kachel.los").forEach(k=>k.classList.remove("los")); const k=$("#k"+nr); if(k) k.classList.add("los"); }
+async function losStarten(){
+  const g=state.gegner.find(x=>x.nr===losNr); verberge("ovAuslosung");
+  state.kandidat=$("#losName").value.trim()||"Gegner Nr. "+losNr; $("#kandidatName").textContent=state.kandidat;
+  const k=$("#k"+losNr); k.classList.remove("los"); k.classList.add("zieht"); g.aktiv=false; g.weg=true; zaehleWand();
+  await warte(1100); k.classList.remove("zieht"); k.classList.add("weg");
+  state.joker={...JOKER_START}; $("#punkte").dataset.v=0; setzePunkte(0);
+  if(aktive().length===0){ return sieg(); }
+  naechsteFrage();
+}
+
+/* ---------- Sieg, Sichern ---------- */
+function sieg(){
+  state.phase="sieg"; alleOverlaysZu();
+  $("#siegText").textContent=`${state.kandidat} hat alle Gegner aus dem Spiel geworfen.`;
+  $("#siegPunkte").textContent=state.punkte.toLocaleString("de-CH")+" Punkte";
+  zeige("ovSieg"); SOUND.sieg(); konfetti();
+}
+function sichern(){
+  verberge("ovEntscheid"); state.phase="gesichert";
+  $("#gesichertText").textContent=`${state.kandidat} steigt aus und nimmt die Punkte mit.`;
+  $("#gesichertPunkte").textContent=state.punkte.toLocaleString("de-CH")+" Punkte";
+  const k=$("#gesichertKnoepfe"); k.innerHTML="";
+  if(aktive().length) k.appendChild(knopf("Nächste Person auslosen",auslosung,true));
+  k.appendChild(knopf("Neues Spiel",neuesSpiel,!aktive().length));
+  zeige("ovGesichert"); SOUND.richtig(); konfetti(1200);
+}
+
+/* ---------- Joker ---------- */
+function jokerDoppel(){ if(state.joker.doppel<1) return; state.joker.doppel--; state.doppelAktiv=true; SOUND.joker(); toast("2-fach-Joker: Diese Runde zählt doppelt."); jokerAnzeigen(); }
+function jokerAbc(){ if(state.joker.abc<1) return; ["abcA","abcB","abcC"].forEach(i=>$("#"+i).value=0); zeige("ovAbc"); $("#abcA").focus(); $("#abcA").select(); }
+function abcAnzeigen(){
+  const w={A:+$("#abcA").value||0,B:+$("#abcB").value||0,C:+$("#abcC").value||0}, s=w.A+w.B+w.C||1;
+  state.joker.abc--; state.abcAktiv=true; state.abcWerte=w; verberge("ovAbc"); SOUND.joker();
+  $$(".antwort").forEach(a=>{ const v=w[a.dataset.b]; a.classList.add("sichtbar"); a.querySelector(".abcbalken").style.width=(v/s*100)+"%"; a.querySelector(".abczahl").textContent=v; });
+  jokerAnzeigen();
+}
+function jokerSkip(){
+  if(state.joker.skip<1) return; state.joker.skip--; stopTimer(); stopStaffel();
+  state.uebersprungen=true; state.gewaehlt=null; state.phase="aufloesung"; document.body.classList.remove("waehlbar");
+  $$(".antwort").forEach(a=>a.classList.add("sichtbar")); SOUND.joker(); jokerAnzeigen(); aufloesen();
+}
+function jokerSpick(){
+  if(state.joker.spick<1) return; state.joker.spick--; jokerAnzeigen(); SOUND.joker();
+  let r=SPICK; $("#spickZahl").textContent=r; zeige("ovSpick");
+  clearInterval(spickTimer);
+  spickTimer=setInterval(()=>{ r--; $("#spickZahl").textContent=Math.max(0,r); if(r<=3&&r>0) ton(660,.1,"square",.06); if(r<=0){ clearInterval(spickTimer); ton(330,.5,"square",.1); setTimeout(()=>verberge("ovSpick"),600); } },1000);
+}
+function jokerReset(){ state.joker={...JOKER_START}; jokerAnzeigen(); toast("Joker zurückgesetzt."); }
+
+/* ---------- Übersicht ---------- */
+function uebersicht(){
+  const tb=$("#listeBody"); tb.innerHTML="";
+  FRAGEN.forEach((f,i)=>{ const tr=document.createElement("tr"); if(state.gespielt.has(i)) tr.className="gespielt";
+    [String(i+1),f.ls,f.frage,f.richtig+": "+f.antworten[f.richtig]].forEach(t=>{ const td=document.createElement("td"); td.textContent=t; tr.appendChild(td); });
+    tr.onclick=()=>{ verberge("uebersicht"); if(state.phase==="start") return; naechsteFrage(i); };
+    tb.appendChild(tr); });
+  zeige("uebersicht");
+}
+
+/* ---------- Konfetti ---------- */
+let konfAnim=null;
+function konfetti(dauer=6000){
+  const c=$("#konfetti"), x=c.getContext("2d"); c.width=innerWidth; c.height=innerHeight;
+  const farben=["#f2c14e","#ffe39a","#45d483","#ff8a5b","#fbf3e4","#c98a1c"];
+  const teile=Array.from({length:260},()=>({x:Math.random()*c.width,y:-Math.random()*c.height,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,
+    w:6+Math.random()*8,h:8+Math.random()*10,r:Math.random()*6,vr:(Math.random()-.5)*.3,f:farben[Math.floor(Math.random()*farben.length)]}));
+  const t0=performance.now(); cancelAnimationFrame(konfAnim);
+  const los=t=>{ x.clearRect(0,0,c.width,c.height); const alt=(t-t0)>dauer;
+    teile.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; if(p.y>c.height&&!alt){ p.y=-20; p.x=Math.random()*c.width; }
+      x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle=p.f; x.fillRect(-p.w/2,-p.h/2,p.w,p.h); x.restore(); });
+    if(!alt||teile.some(p=>p.y<c.height)) konfAnim=requestAnimationFrame(los); else x.clearRect(0,0,c.width,c.height); };
+  konfAnim=requestAnimationFrame(los);
+}
+function stoppeKonfetti(){ cancelAnimationFrame(konfAnim); const c=$("#konfetti"); c.getContext("2d").clearRect(0,0,c.width,c.height); }
+
+/* ---------- Ereignisse ---------- */
+function mute(){ state.mute=!state.mute; $("#muteBtn").textContent=state.mute?"🔇":"🔊"; }
+$("#startBtn").onclick=spielStarten;
+$("#inGegnerR").oninput=e=>$("#inGegner").value=e.target.value;
+$("#inGegner").oninput=e=>$("#inGegnerR").value=e.target.value;
+$("#inName").onkeydown=e=>{ if(e.key==="Enter") spielStarten(); };
+$$(".antwort").forEach(a=>a.onclick=()=>antwortKlick(a.dataset.b));
+$("#jaBtn").onclick=einloggen; $("#neinBtn").onclick=einloggenAbbrechen;
+$("#slider").oninput=e=>$("#sliderZahl").value=e.target.value;
+$("#sliderZahl").oninput=e=>{ const m=+e.target.max; let v=Math.max(0,Math.min(m,+e.target.value||0)); $("#slider").value=v; };
+$("#sliderZahl").onkeydown=e=>{ if(e.key==="Enter") ausscheiden(); };
+$("#ausscheidenBtn").onclick=ausscheiden;
+$("#sichernBtn").onclick=sichern; $("#weiterBtn").onclick=()=>{ verberge("ovEntscheid"); naechsteFrage(); };
+$("#losStart").onclick=losStarten; $("#losName").onkeydown=e=>{ if(e.key==="Enter") losStarten(); };
+$("#jDoppel").onclick=jokerDoppel; $("#jAbc").onclick=jokerAbc; $("#jSkip").onclick=jokerSkip; $("#jSpick").onclick=jokerSpick;
+$("#abcOk").onclick=abcAnzeigen;
+$("#muteBtn").onclick=mute;
+$("#tNext").onclick=()=>{ if(state.phase!=="start") naechsteFrage(); };
+$("#tJoker").onclick=jokerReset; $("#tNeu").onclick=neuesSpiel; $("#tListe").onclick=uebersicht;
+$$("[data-neu]").forEach(b=>b.onclick=neuesSpiel);
+$$("[data-zu]").forEach(b=>b.onclick=()=>{ const o=b.closest(".overlay"); o.classList.remove("an"); if(o.id==="ovSpick") clearInterval(spickTimer); });
+document.addEventListener("keydown",e=>{
+  if(e.target.matches("input")) { if(e.key==="Escape") e.target.blur(); return; }
+  const k=e.key.toLowerCase();
+  if(k==="m") mute();
+  else if(k==="n" && state.phase!=="start" && !$(".overlay.an:not(#uebersicht)")) naechsteFrage();
+  else if(e.key==="Escape"){
+    for(const id of ["uebersicht","ovSpick","ovAbc"]) if($("#"+id).classList.contains("an")){ verberge(id); if(id==="ovSpick") clearInterval(spickTimer); return; }
+    if(state.phase==="bestaetigen") einloggenAbbrechen();
+  }
+});
+const _naechste=naechsteFrage;
+/* abcWerte pro Runde zurücksetzen */
+naechsteFrage=function(i){ state.abcWerte=null; return _naechste(i); };
+neuesSpiel();
+</script>
+</body>
+</html>
