@@ -2,7 +2,7 @@
   {
     "id": "2.01-5",
     "ls": "LS 2.01",
-    "thema": "Bossing",
+    "thema": "Mobbing am Arbeitsplatz",
     "frage": "Wie heisst es, wenn Vorgesetzte Mitarbeitenden das Leben am Arbeitsplatz unerträglich machen?",
     "antworten": {
       "A": "Bossing",
@@ -20,7 +20,7 @@
     "frage": "Welche Rolle hat die Mediationsperson im Mediationsverfahren?",
     "antworten": {
       "A": "Sie entscheidet verbindlich, welche Lösung gilt.",
-      "B": "Sie wacht über Verfahren und Diskussionsregeln, ohne selbst zu entscheiden.",
+      "B": "Sie wacht über das Verfahren, entscheidet aber nicht selbst.",
       "C": "Sie setzt die Lösung gegen den Widerstand einer Partei durch."
     },
     "richtig": "B",
@@ -34,17 +34,17 @@
     "frage": "Woran erkennen Sie in der Gewaltfreien Kommunikation ein echtes Gefühl?",
     "antworten": {
       "A": "Es beschreibt, was die andere Person getan hat.",
-      "B": "Es beginnt mit «Ich fühle mich …» und nennt den Grund.",
+      "B": "Es enthält eine Interpretation wie «Ich fühle mich angegriffen».",
       "C": "Der Satz mit «ich bin …» ergibt einen sinnvollen Satz."
     },
     "richtig": "C",
-    "erklaerung": "Wenn ein Gefühlssatz mit «ich bin …» einen sinnvollen Satz ergibt, ist es ein echtes Gefühl. Pseudogefühle wie «Ich fühle mich angegriffen» beziehen sich auf Interpretationen oder Gedanken.",
+    "erklaerung": "Ergibt ein Gefühlssatz mit «ich bin …» einen sinnvollen Satz, ist es ein echtes Gefühl. «Ich fühle mich angegriffen» ist dagegen ein Pseudogefühl, weil es eine Interpretation ist.",
     "quelle": "Careum HKB A, S. 287"
   },
   {
     "id": "2.01-8",
     "ls": "LS 2.01",
-    "thema": "Konfliktscheue Haltung",
+    "thema": "Grundhaltungen nach Glasl",
     "frage": "Welche Haltung nach Glasl vermeidet harte Austragungsformen und unterdrückt eigene Gefühle?",
     "antworten": {
       "A": "Die streitlustige Haltung",

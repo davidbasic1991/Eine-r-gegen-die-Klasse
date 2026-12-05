@@ -5,18 +5,18 @@
     "thema": "Vorsorgeauftrag",
     "frage": "Was gilt für den Vorsorgeauftrag, anders als für die Patientenverfügung?",
     "antworten": {
-      "A": "Er braucht die Mitunterschrift einer Ärztin",
-      "B": "Er muss bei der KESB hinterlegt werden",
-      "C": "Er muss eigenhändig verfasst oder notariell beurkundet werden"
+      "A": "Schriftform mit Datum und Unterschrift genügt",
+      "B": "Die KESB verfasst ihn für die betroffene Person",
+      "C": "Er muss eigenhändig oder notariell erstellt werden"
     },
     "richtig": "C",
-    "erklaerung": "Der Vorsorgeauftrag ist immer eigenhändig zu verfassen, zu datieren und zu unterschreiben oder notariell beurkunden zu lassen. Bei der Patientenverfügung genügt es, sie schriftlich zu errichten, zu datieren und zu unterzeichnen.",
+    "erklaerung": "Der Vorsorgeauftrag ist eigenhändig zu verfassen, zu datieren und zu unterschreiben oder notariell zu beurkunden. Bei der Patientenverfügung genügt dagegen die Schriftform mit Datum und Unterschrift.",
     "quelle": "Careum HKB A, S. 71-72"
   },
   {
     "id": "2.05-6",
     "ls": "LS 2.05",
-    "thema": "Mitwirkungsbeistandschaft",
+    "thema": "Beistandschaften im Erwachsenenschutz",
     "frage": "Welche Beistandschaft entspricht der altrechtlichen Beiratschaft?",
     "antworten": {
       "A": "Die Mitwirkungsbeistandschaft",

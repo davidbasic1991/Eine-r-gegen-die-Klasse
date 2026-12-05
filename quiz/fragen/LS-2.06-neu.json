@@ -33,9 +33,9 @@
     "thema": "Entstehung sexueller Orientierung",
     "frage": "Was weiss man heute über den Einfluss von Kindheitserfahrungen auf die sexuelle Orientierung?",
     "antworten": {
-      "A": "Sie haben keinen wesentlichen Einfluss.",
-      "B": "Sie prägen sie über die Beziehung zur Mutter.",
-      "C": "Sie entsteht durch gleichgeschlechtliche Doktorspiele."
+      "A": "Frühe Erlebnisse wirken sich nicht wesentlich aus.",
+      "B": "Sie wird durch die Beziehung zur Mutter geprägt.",
+      "C": "Sie wird durch gleichgeschlechtliche Doktorspiele ausgelöst."
     },
     "richtig": "A",
     "erklaerung": "Heute weiss man, dass Kindheitserfahrungen keinen wesentlichen Einfluss auf die sexuelle Orientierung haben. Frühere Erklärungen wie eine enge Mutterbeziehung oder Doktorspiele haben sich als falsch erwiesen.",
@@ -45,14 +45,14 @@
     "id": "2.06-7",
     "ls": "LS 2.06",
     "thema": "Sexualerziehung",
-    "frage": "Was ist Sexualerziehung laut Careum immer auch?",
+    "frage": "Wie beschreibt Careum die Sexualerziehung?",
     "antworten": {
-      "A": "Gesundheitserziehung",
-      "B": "Bewegungserziehung",
-      "C": "Sozialerziehung"
+      "A": "Als blosse Aufklärung über Körper und Fortpflanzung",
+      "B": "Als eigenes Fach neben der allgemeinen Erziehung",
+      "C": "Als etwas, das immer auch Sozialerziehung ist"
     },
     "richtig": "C",
-    "erklaerung": "Sexuelles Verhalten findet im sozialen Austausch statt und lässt sich nicht von der allgemeinen Erziehung trennen. Sexualerziehung ist deshalb mehr als blosse Aufklärung.",
+    "erklaerung": "Sexualerziehung ist immer auch Sozialerziehung und lässt sich nicht von der allgemeinen Erziehung trennen. Sie ist damit mehr als blosse Aufklärung.",
     "quelle": "Careum HKB C, S. 151"
   }
 ]

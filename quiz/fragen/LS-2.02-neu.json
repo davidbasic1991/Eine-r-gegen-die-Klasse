@@ -45,14 +45,14 @@
     "id": "2.02-8",
     "ls": "LS 2.02",
     "thema": "Phasen der Sozialisation",
-    "frage": "In welchem Lebensabschnitt findet die tertiäre Sozialisation statt?",
+    "frage": "In welcher Sozialisationsphase prägen Beruf und Partnerschaft die Entwicklung?",
     "antworten": {
-      "A": "In Erwerbstätigkeit, Partnerschaft und Elternschaft",
-      "B": "In der Jugend und im frühen Erwachsenenalter",
-      "C": "Im Rentnerdasein und in der Grosselternschaft"
+      "A": "In der tertiären Sozialisation",
+      "B": "In der primären Sozialisation",
+      "C": "In der sekundären Sozialisation"
     },
     "richtig": "A",
-    "erklaerung": "Die tertiäre Sozialisation findet in Erwerbstätigkeit, Partnerschaft und Elternschaft statt. Jugend und frühes Erwachsenenalter gehören zur sekundären, das Rentnerdasein zur quartären Sozialisation.",
-    "quelle": "HEP 1, S. 169"
+    "erklaerung": "Zur tertiären Sozialisation gehören Erwerbstätigkeit beziehungsweise Beruf, Partnerschaft und Elternschaft. Die primäre Sozialisation findet in der frühen Kindheit statt.",
+    "quelle": "HEP 1, S. 169; Kinderpflege, S. 246"
   }
 ]
