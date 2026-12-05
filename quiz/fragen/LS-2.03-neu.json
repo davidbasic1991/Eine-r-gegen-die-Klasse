@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.03-5",
+    "ls": "LS 2.03",
+    "thema": "Status in der Gruppe",
+    "frage": "Wovon hängt der Status (Rang) eines Gruppenmitglieds vor allem ab?",
+    "antworten": {
+      "A": "Von der Dauer der bisherigen Gruppenzugehörigkeit",
+      "B": "Von der offiziell zugewiesenen formellen Rolle",
+      "C": "Vom Wert der Person für die Gruppe"
+    },
+    "richtig": "C",
+    "erklaerung": "Der Status ergibt sich aus dem Wert der Person für die Gruppe: Je nützlicher sie für die Gruppenziele ist und je deutlicher sie die Werte und Normen vertritt, desto höher ist ihr Rang.",
+    "quelle": "Careum HKB C, Kap. 3.4.2 B, PDF-S. 2"
+  },
+  {
+    "id": "2.03-6",
+    "ls": "LS 2.03",
+    "thema": "Gruppensozialisation",
+    "frage": "Wie heisst die Anpassung an die Normen und Verhaltenspraktiken einer Gruppe?",
+    "antworten": {
+      "A": "Gruppensozialisation",
+      "B": "Gruppenkohäsion",
+      "C": "Gruppenidentität"
+    },
+    "richtig": "A",
+    "erklaerung": "Der Beeinflussungsprozess durch die Gruppe und die Anpassung an deren Normen und Verhaltenspraktiken wird als Gruppensozialisation bezeichnet. Kohäsion meint dagegen den inneren Zusammenhalt.",
+    "quelle": "Careum HKB C, S. 114"
+  },
+  {
+    "id": "2.03-7",
+    "ls": "LS 2.03",
+    "thema": "Gruppendynamische Rollen",
+    "frage": "Welche gruppendynamische Rolle wird von den anderen immer für Probleme und Konflikte verantwortlich gemacht?",
+    "antworten": {
+      "A": "Mitläufer:in",
+      "B": "Sündenbock",
+      "C": "Inoffizielle:r Führer:in"
+    },
+    "richtig": "B",
+    "erklaerung": "Der Sündenbock wird für Probleme und Konflikte der Gruppe verantwortlich gemacht und bekommt unangenehme Themen zugeschoben. Das stabilisiert die Gruppe, weil sich alle gemeinsam gegen ihn richten.",
+    "quelle": "Careum HKB C, S. 116"
+  },
+  {
+    "id": "2.03-8",
+    "ls": "LS 2.03",
+    "thema": "Gruppenzusammenhalt",
+    "frage": "Was fördert laut HEP den Zusammenhalt (Kohäsion) einer Gruppe?",
+    "antworten": {
+      "A": "Eine möglichst grosse Anzahl an Mitgliedern",
+      "B": "Das Anstreben und Erreichen gemeinsamer Ziele",
+      "C": "Das Fernhalten von jedem Druck von aussen"
+    },
+    "richtig": "B",
+    "erklaerung": "Der Zusammenhalt wird durch gemeinsame Ziele gefördert, durch gemeinsam verbrachte Zeit verstärkt und kann auch durch Widerstände oder Druck von aussen erhöht werden. Vorteilhaft ist zudem eine überschaubare Mitgliederzahl.",
+    "quelle": "HEP 1, S. 624"
+  }
+]

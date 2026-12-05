@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2.05-5",
+    "ls": "LS 2.05",
+    "thema": "Vorsorgeauftrag",
+    "frage": "Was gilt für den Vorsorgeauftrag, anders als für die Patientenverfügung?",
+    "antworten": {
+      "A": "Er braucht die Mitunterschrift einer Ärztin",
+      "B": "Er muss bei der KESB hinterlegt werden",
+      "C": "Er muss eigenhändig verfasst oder notariell beurkundet werden"
+    },
+    "richtig": "C",
+    "erklaerung": "Der Vorsorgeauftrag ist immer eigenhändig zu verfassen, zu datieren und zu unterschreiben oder notariell beurkunden zu lassen. Bei der Patientenverfügung genügt es, sie schriftlich zu errichten, zu datieren und zu unterzeichnen.",
+    "quelle": "Careum HKB A, S. 71-72"
+  },
+  {
+    "id": "2.05-6",
+    "ls": "LS 2.05",
+    "thema": "Mitwirkungsbeistandschaft",
+    "frage": "Welche Beistandschaft entspricht der altrechtlichen Beiratschaft?",
+    "antworten": {
+      "A": "Die Mitwirkungsbeistandschaft",
+      "B": "Die Begleitbeistandschaft",
+      "C": "Die Vertretungsbeistandschaft"
+    },
+    "richtig": "A",
+    "erklaerung": "Bei der Mitwirkungsbeistandschaft können die betroffene Person und die Beistandsperson nur gemeinsam handeln. Die Begleitbeistandschaft ist dagegen der schwächste Eingriff.",
+    "quelle": "Careum HKB A, S. 69"
+  },
+  {
+    "id": "2.05-7",
+    "ls": "LS 2.05",
+    "thema": "Subsidiarität im Kindesschutz",
+    "frage": "Was bedeutet es, dass Kindesschutzmassnahmen subsidiär angewandt werden?",
+    "antworten": {
+      "A": "Sie werden zur Bestrafung der Eltern angeordnet",
+      "B": "Zuerst wird geprüft, ob andere Hilfe genügt",
+      "C": "Sie setzen ein Verschulden der Eltern voraus"
+    },
+    "richtig": "B",
+    "erklaerung": "Zuerst wird geprüft, ob mithilfe anderer Personen oder Stellen eine Verbesserung erreicht werden kann. Die Massnahmen werden zum Wohl des Kindes angeordnet, nicht zur Bestrafung der Eltern.",
+    "quelle": "Careum HKB A, S. 63"
+  }
+]

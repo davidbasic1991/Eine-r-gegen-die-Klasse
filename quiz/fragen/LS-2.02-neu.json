@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.02-5",
+    "ls": "LS 2.02",
+    "thema": "Maslow Bedürfnispyramide",
+    "frage": "Wie hängen die Stufen der Bedürfnispyramide nach Maslow zusammen?",
+    "antworten": {
+      "A": "Alle Stufen müssen gleichzeitig erfüllt sein",
+      "B": "Höhere Bedürfnisse folgen erst nach den grundlegenden",
+      "C": "Die Stufen sind unabhängig und frei wählbar"
+    },
+    "richtig": "B",
+    "erklaerung": "Der Hierarchie liegt die Annahme zugrunde, dass zunächst die grundlegenden Bedürfnisse befriedigt sein müssen; erst dann können die nächsthöheren verwirklicht werden.",
+    "quelle": "HEP 1, S. 137"
+  },
+  {
+    "id": "2.02-6",
+    "ls": "LS 2.02",
+    "thema": "Dialogisches Prinzip Buber",
+    "frage": "Was meint Martin Buber mit «Der Mensch wird am Du zum Ich»?",
+    "antworten": {
+      "A": "Das Ich besteht schon vor jeder Begegnung mit einem Du",
+      "B": "Ich und Du verschmelzen in der Begegnung zu einer Einheit",
+      "C": "Das Ich entsteht erst durch die Interaktion mit dem Gegenüber"
+    },
+    "richtig": "C",
+    "erklaerung": "Das Ich ist nicht die Voraussetzung, sondern das Produkt der Interaktion. Die Partner:innen sind zwei nicht identische Pole, die nicht miteinander verschmelzen.",
+    "quelle": "HEP 1, S. 332"
+  },
+  {
+    "id": "2.02-7",
+    "ls": "LS 2.02",
+    "thema": "Patchworkfamilie",
+    "frage": "Was kennzeichnet eine Patchworkfamilie laut HEP Band 2?",
+    "antworten": {
+      "A": "Eltern bekommen in neuer Partnerschaft zusätzlich gemeinsame Kinder",
+      "B": "Ein Elternteil lebt allein mit einem oder mehreren Kindern",
+      "C": "Zwei Generationen leben mit eigenen, adoptierten oder Pflege-Kindern zusammen"
+    },
+    "richtig": "A",
+    "erklaerung": "Bei der Patchworkfamilie bekommen Mütter und Väter in einer neuen Partnerschaft zusätzlich gemeinsame Kinder. Die anderen Antworten beschreiben Ein-Eltern-Familie und Kernfamilie.",
+    "quelle": "HEP 2, S. 178"
+  },
+  {
+    "id": "2.02-8",
+    "ls": "LS 2.02",
+    "thema": "Phasen der Sozialisation",
+    "frage": "In welchem Lebensabschnitt findet die tertiäre Sozialisation statt?",
+    "antworten": {
+      "A": "In Erwerbstätigkeit, Partnerschaft und Elternschaft",
+      "B": "In der Jugend und im frühen Erwachsenenalter",
+      "C": "Im Rentnerdasein und in der Grosselternschaft"
+    },
+    "richtig": "A",
+    "erklaerung": "Die tertiäre Sozialisation findet in Erwerbstätigkeit, Partnerschaft und Elternschaft statt. Jugend und frühes Erwachsenenalter gehören zur sekundären, das Rentnerdasein zur quartären Sozialisation.",
+    "quelle": "HEP 1, S. 169"
+  }
+]

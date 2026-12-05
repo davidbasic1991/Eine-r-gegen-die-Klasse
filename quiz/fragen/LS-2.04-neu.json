@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2.04-5",
+    "ls": "LS 2.04",
+    "thema": "Fünf Grundsätze Menschenwürde",
+    "frage": "Bei welchem Grundsatz trifft man eigene Entscheidungen, sofern man sich oder andere nicht gefährdet?",
+    "antworten": {
+      "A": "Selbstbestimmung",
+      "B": "Integration",
+      "C": "Gleichbehandlung"
+    },
+    "richtig": "A",
+    "erklaerung": "Selbstbestimmung heisst, im Hinblick auf das eigene Wohlbefinden die eigene Wahl zu treffen, sofern man sich oder andere dabei nicht gefährdet. Gleichbehandlung betrifft den gleichen Anspruch auf die Menschenrechte, Integration die Berücksichtigung aller Bedürfnisse.",
+    "quelle": "Careum HKB A, S. 43"
+  },
+  {
+    "id": "2.04-6",
+    "ls": "LS 2.04",
+    "thema": "UN-Behindertenrechtskonvention",
+    "frage": "Was gilt für die UN-Behindertenrechtskonvention (BRK)?",
+    "antworten": {
+      "A": "Sie schafft zusätzliche Sonderrechte für Menschen mit Beeinträchtigung.",
+      "B": "Sie überträgt die Grundrechte der AEMR auf Menschen mit Beeinträchtigung.",
+      "C": "Sie gilt nur für Kinder und Jugendliche mit Beeinträchtigung."
+    },
+    "richtig": "B",
+    "erklaerung": "Die BRK schafft keine Sonderrechte, sondern übernimmt die Grundrechte der AEMR und überträgt sie auf die besondere Situation von Menschen mit Beeinträchtigung.",
+    "quelle": "Careum HKB A, S. 52"
+  },
+  {
+    "id": "2.04-7",
+    "ls": "LS 2.04",
+    "thema": "Menschenbilder im Wandel",
+    "frage": "Wie heisst das Menschenbild des 19. Jahrhunderts, das den Menschen als berechenbar und reparierbar sieht?",
+    "antworten": {
+      "A": "Ganzheitliches Menschenbild",
+      "B": "Christliches Menschenbild",
+      "C": "Mechanistisches Menschenbild"
+    },
+    "richtig": "C",
+    "erklaerung": "Im 19. Jahrhundert entstand das mechanistische Menschenbild: der Mensch als Maschine, berechenbar, reparierbar und, wenn defekt, wegzuwerfen. Das ganzheitliche Menschenbild ist erst heute aktuell.",
+    "quelle": "Careum ABK K, S. K12"
+  }
+]

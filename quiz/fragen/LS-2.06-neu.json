@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2.06-4",
+    "ls": "LS 2.06",
+    "thema": "Formen sexueller Orientierung",
+    "frage": "Welche Orientierung richtet das Begehren auf Menschen aller Geschlechtsidentitäten?",
+    "antworten": {
+      "A": "Polysexualität",
+      "B": "Pansexualität",
+      "C": "Bisexualität"
+    },
+    "richtig": "B",
+    "erklaerung": "Bei der Pansexualität richtet sich das Begehren auf Menschen aller Geschlechtsidentitäten. Polysexuelle fühlen sich nicht zu allen Geschlechtsidentitäten hingezogen.",
+    "quelle": "Careum HKB C, S. 142-143, Tab. 34"
+  },
+  {
+    "id": "2.06-5",
+    "ls": "LS 2.06",
+    "thema": "Geschlechtsidentität und Begriffe",
+    "frage": "Wie nennt man Menschen, deren psychische Geschlechtsidentität sich vom biologischen Geschlecht unterscheidet?",
+    "antworten": {
+      "A": "Intersexuelle",
+      "B": "Agender-Personen",
+      "C": "Transgender"
+    },
+    "richtig": "C",
+    "erklaerung": "Transgender bezeichnet Menschen, deren psychische Geschlechtsidentität sich vom biologischen Geschlecht unterscheidet. Intersexuelle Menschen haben männliche und weibliche Geschlechtsmerkmale.",
+    "quelle": "Careum HKB C, S. 141"
+  },
+  {
+    "id": "2.06-6",
+    "ls": "LS 2.06",
+    "thema": "Entstehung sexueller Orientierung",
+    "frage": "Was weiss man heute über den Einfluss von Kindheitserfahrungen auf die sexuelle Orientierung?",
+    "antworten": {
+      "A": "Sie haben keinen wesentlichen Einfluss.",
+      "B": "Sie prägen sie über die Beziehung zur Mutter.",
+      "C": "Sie entsteht durch gleichgeschlechtliche Doktorspiele."
+    },
+    "richtig": "A",
+    "erklaerung": "Heute weiss man, dass Kindheitserfahrungen keinen wesentlichen Einfluss auf die sexuelle Orientierung haben. Frühere Erklärungen wie eine enge Mutterbeziehung oder Doktorspiele haben sich als falsch erwiesen.",
+    "quelle": "Careum HKB C, S. 143"
+  },
+  {
+    "id": "2.06-7",
+    "ls": "LS 2.06",
+    "thema": "Sexualerziehung",
+    "frage": "Was ist Sexualerziehung laut Careum immer auch?",
+    "antworten": {
+      "A": "Gesundheitserziehung",
+      "B": "Bewegungserziehung",
+      "C": "Sozialerziehung"
+    },
+    "richtig": "C",
+    "erklaerung": "Sexuelles Verhalten findet im sozialen Austausch statt und lässt sich nicht von der allgemeinen Erziehung trennen. Sexualerziehung ist deshalb mehr als blosse Aufklärung.",
+    "quelle": "Careum HKB C, S. 151"
+  }
+]
