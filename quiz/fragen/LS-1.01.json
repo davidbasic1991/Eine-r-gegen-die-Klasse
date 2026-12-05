@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.01-1",
+    "ls": "LS 1.01",
+    "thema": "Werte und Normen",
+    "frage": "Was bezeichnen Normen im Unterschied zu Werten?",
+    "antworten": {
+      "A": "Was getan werden soll, um Werte zu respektieren",
+      "B": "Was als wertvoll gilt und geschützt werden soll",
+      "C": "Grundfragen nach einem guten Leben, dem wir nachstreben"
+    },
+    "richtig": "A",
+    "erklaerung": "Normen sind Regeln dafür, was getan werden soll, um den Respekt vor Werten umzusetzen. Was als wertvoll und schützenswert gilt, sind die Werte selbst; nach dem guten Leben fragt die Ethik.",
+    "quelle": "HEP Band 1, S. 88"
+  },
+  {
+    "id": "1.01-2",
+    "ls": "LS 1.01",
+    "thema": "Dimensionen der Handlungskompetenz",
+    "frage": "Eine Fachperson Betreuung reflektiert ihr Handeln eigenverantwortlich und lernt aus den Grenzen ihrer Belastbarkeit. Welche Dimension zeigt sich hier?",
+    "antworten": {
+      "A": "Methodenkompetenz",
+      "B": "Selbstkompetenz",
+      "C": "Sozialkompetenz"
+    },
+    "richtig": "B",
+    "erklaerung": "Laut Bildungsplan gehört das eigenverantwortliche Reflektieren und das Lernen aus den Grenzen der Belastbarkeit zur Selbstkompetenz. Methodenkompetenz meint das Organisieren der Arbeit und Arbeitstechniken, Sozialkompetenz das Gestalten von Beziehungen.",
+    "quelle": "Bildungsplan FaBe 2020, S. 4"
+  },
+  {
+    "id": "1.01-3",
+    "ls": "LS 1.01",
+    "thema": "Rollenkonflikte",
+    "frage": "Eine Fachperson soll die Selbstbestimmung betreuter Personen unterstützen, muss aber zugleich den institutionellen Rahmen umsetzen. Welcher Konflikt ist das?",
+    "antworten": {
+      "A": "Interrollenkonflikt",
+      "B": "Rollen-Selbstbild-Konflikt",
+      "C": "Intrarollenkonflikt"
+    },
+    "richtig": "C",
+    "erklaerung": "Die widersprüchlichen Erwartungen liegen innerhalb einer einzigen Rolle, der Berufsrolle: ein Intrarollenkonflikt. Ein Interrollenkonflikt entsteht dagegen zwischen verschiedenen Rollen einer Person, etwa Beruf und Freundschaft.",
+    "quelle": "HEP Band 1, S. 59"
+  }
+]

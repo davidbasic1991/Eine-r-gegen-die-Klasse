@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.08-1",
+    "ls": "LS 1.08",
+    "thema": "Sehnen und Bänder",
+    "frage": "Beim Beugen des Ellenbogens spannt sich der Bizeps an. Welche Aufgabe übernimmt dabei die Bizepssehne?",
+    "antworten": {
+      "A": "Sie stabilisiert das Ellenbogengelenk.",
+      "B": "Sie verringert die Reibung im Gelenk.",
+      "C": "Sie überträgt die Muskelverkürzung auf den Unterarm."
+    },
+    "richtig": "C",
+    "erklaerung": "Sehnen übertragen die Verkürzung der Muskulatur auf das Skelett, so entsteht im Ellenbogen die Beugung. Die Bänder stabilisieren die Gelenke, der Knorpel vermindert die Reibung.",
+    "quelle": "GesÖko S. 79"
+  },
+  {
+    "id": "1.08-2",
+    "ls": "LS 1.08",
+    "thema": "Motorische Fähigkeiten",
+    "frage": "Neben Grob- und Feinmotorik unterscheidet man weitere motorische Fähigkeiten. Zu welcher Gruppe gehören Ausdauer und Kraft?",
+    "antworten": {
+      "A": "Zu den koordinativen Fähigkeiten",
+      "B": "Zu den konditionellen Fähigkeiten",
+      "C": "Zu den feinmotorischen Fähigkeiten"
+    },
+    "richtig": "B",
+    "erklaerung": "Ausdauer und Kraft sind konditionelle Fähigkeiten. Koordinative Fähigkeiten verbinden verschiedene Bewegungsabläufe miteinander.",
+    "quelle": "Kinderpflege S. 156"
+  },
+  {
+    "id": "1.08-3",
+    "ls": "LS 1.08",
+    "thema": "Funktionen von Bewegung",
+    "frage": "Wer sich beim Bewegen mit anderen misst und dabei Erfolge und Misserfolge verarbeitet, erlebt vor allem welche Funktion von Bewegung?",
+    "antworten": {
+      "A": "Die komparative Funktion",
+      "B": "Die adaptive Funktion",
+      "C": "Die impressive Funktion"
+    },
+    "richtig": "A",
+    "erklaerung": "Die komparative Funktion heisst: sich mit anderen vergleichen, sich im Wettbewerb messen, Erfolge und Misserfolge verarbeiten. Bei der adaptiven Funktion geht es um Grenzen, Leistungssteigerung und den Umgang mit Belastungen.",
+    "quelle": "EuE 2 S. 214; HEP 2 S. 301"
+  }
+]

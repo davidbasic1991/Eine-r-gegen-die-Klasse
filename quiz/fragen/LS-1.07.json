@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.07-1",
+    "ls": "LS 1.07",
+    "thema": "IPERKA",
+    "frage": "Bevor Sie eine erledigte Arbeit übergeben, vergleichen Sie sie mit den Vorgaben und lassen sie von jemand anderem prüfen. Welcher IPERKA-Schritt ist das?",
+    "antworten": {
+      "A": "Realisieren",
+      "B": "Kontrollieren",
+      "C": "Auswerten"
+    },
+    "richtig": "B",
+    "erklaerung": "Beim Kontrollieren wird jede Arbeit vor der Übergabe mit den Vorgaben verglichen, am besten durch eine andere Person. Beim Auswerten geht man danach den ganzen Ablauf durch, um sich selbst einzuschätzen und für den nächsten Auftrag zu lernen.",
+    "quelle": "IPERKA-Merkblatt, S. 2-5"
+  },
+  {
+    "id": "1.07-2",
+    "ls": "LS 1.07",
+    "thema": "6-Schritte-Treppe",
+    "frage": "Nach einer Gruppenaktivität fragen Sie sich: «Habe ich bestimmte Mitglieder bevorzugt?» Zu welchem Schritt der 6-Schritte-Treppe gehört diese Frage?",
+    "antworten": {
+      "A": "Reflexion des eigenen Handelns",
+      "B": "Auswertung und Nachbereitung",
+      "C": "Planung der Aktivität"
+    },
+    "richtig": "A",
+    "erklaerung": "Die Frage richtet sich auf das eigene Verhalten gegenüber den betreuten Personen und gehört deshalb zur Reflexion des eigenen Handelns. Die Auswertung fragt nach der Aktivität selbst, etwa nach Ort, Zeit, Thema und Zielerreichung.",
+    "quelle": "Careum HKB B, S. 24"
+  },
+  {
+    "id": "1.07-3",
+    "ls": "LS 1.07",
+    "thema": "SMART-Zielformulierung",
+    "frage": "Ziel: «Die betreute Person kann bis in vier Wochen selbstständig mit der Giesskanne die Pflanzen giessen.» Welcher Satzteil erfüllt nach Lehrmittel das «M»?",
+    "antworten": {
+      "A": "bis in vier Wochen",
+      "B": "mit der Giesskanne",
+      "C": "selbstständig"
+    },
+    "richtig": "C",
+    "erklaerung": "In den Beispielen des Lehrmittels steht «selbstständig» für messbar, wie bei Susi und Hugo. Die Zeitangabe «bis in …» steht für terminiert, das Hilfsmittel für realistisch.",
+    "quelle": "Careum ABK N, S. N36-N37"
+  }
+]

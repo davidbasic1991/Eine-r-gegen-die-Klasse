@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.06-1",
+    "ls": "LS 1.06",
+    "thema": "Ich-Botschaften",
+    "frage": "Im Team fehlt am Abend wieder die Dokumentation. Welche Äusserung ist eine Ich-Botschaft?",
+    "antworten": {
+      "A": "«Ich ärgere mich, wenn die Dokumentation am Abend fehlt.»",
+      "B": "«Du machst mich wütend mit deiner fehlenden Dokumentation.»",
+      "C": "«Du vergisst die Dokumentation am Abend schon wieder.»"
+    },
+    "richtig": "A",
+    "erklaerung": "Eine Ich-Botschaft bringt die eigenen Gefühle und Ansichten zum Ausdruck. B nennt zwar ein Gefühl, macht aber das Gegenüber dafür verantwortlich und bewertet sein Verhalten: eine Du-Botschaft.",
+    "quelle": "Kinderpflege, S. 202"
+  },
+  {
+    "id": "1.06-2",
+    "ls": "LS 1.06",
+    "thema": "Aktives Zuhören",
+    "frage": "Eine Angehörige sagt: «Mir wird hier zu wenig erklärt.» Antwort: «Wenn ich Sie richtig verstehe, fehlen Ihnen Informationen von uns.» Welche Technik ist das?",
+    "antworten": {
+      "A": "Verbalisieren",
+      "B": "Nachfragen",
+      "C": "Paraphrasieren"
+    },
+    "richtig": "C",
+    "erklaerung": "Paraphrasieren heisst, das Gesagte mit eigenen Worten zu wiederholen. Beim Verbalisieren würde ein unausgesprochenes Gefühl benannt, beim Nachfragen eine Detailfrage gestellt.",
+    "quelle": "HEP 1, S. 608"
+  },
+  {
+    "id": "1.06-3",
+    "ls": "LS 1.06",
+    "thema": "Verbal, paraverbal, nonverbal",
+    "frage": "Eine Fachperson sagt «Ich habe Zeit für Sie» und seufzt dabei hörbar. Zu welcher Ausdrucksebene gehört das Seufzen?",
+    "antworten": {
+      "A": "Zur nonverbalen Ebene",
+      "B": "Zur paraverbalen Ebene",
+      "C": "Zur verbalen Ebene"
+    },
+    "richtig": "B",
+    "erklaerung": "Paraverbal ist, wie etwas gesagt wird, dazu gehören auch mitschwingende Emotionen wie Seufzen. Nonverbal wäre der körpersprachliche Ausdruck wie Mimik, Gestik oder Körperhaltung.",
+    "quelle": "HEP 1, S. 572"
+  },
+  {
+    "id": "1.06-4",
+    "ls": "LS 1.06",
+    "thema": "Kommunikationsquadrat",
+    "frage": "Auf «Bitte vergessen Sie nicht die Dokumentation!» hört eine Kollegin: «Sie denkt, ich bin unzuverlässig!» Mit welchem Ohr hört sie?",
+    "antworten": {
+      "A": "Mit dem Selbstkundgabe-Ohr",
+      "B": "Mit dem Appell-Ohr",
+      "C": "Mit dem Beziehungs-Ohr"
+    },
+    "richtig": "C",
+    "erklaerung": "Das Beziehungs-Ohr fragt «Wie steht sie zu mir?», und die Kollegin hört heraus, was die andere von ihr hält. Das Selbstkundgabe-Ohr würde fragen, was die Sprecherin über sich selbst offenbart.",
+    "quelle": "Kinderpflege, S. 198 und 199"
+  }
+]

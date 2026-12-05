@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1.05-1",
+    "ls": "LS 1.05",
+    "thema": "Arten der Beschlussfassung",
+    "frage": "Eine delegierte Arbeitsgruppe überarbeitet ein Verfahren. Ihr Beschluss gilt danach für das ganze Team. Welche Art der Beschlussfassung ist das?",
+    "antworten": {
+      "A": "Einzelentscheidung",
+      "B": "Mehrheitsentscheidung",
+      "C": "Minderheitsentscheidung"
+    },
+    "richtig": "C",
+    "erklaerung": "Bei der Minderheitsentscheidung entscheidet eine ausgewählte, delegierte Gruppe, und der Beschluss gilt danach für alle. Bei der Mehrheitsentscheidung stimmen dagegen alle ab, bei der Einzelentscheidung entscheidet eine Person.",
+    "quelle": "Careum HKB C, S. 56"
+  },
+  {
+    "id": "1.05-2",
+    "ls": "LS 1.05",
+    "thema": "Regeln der Moderation",
+    "frage": "Sie moderieren eine Gruppenentscheidung, alle Lösungsvorschläge liegen vor. Was tun Sie laut den Moderationsregeln, bevor die Vorschläge beurteilt werden?",
+    "antworten": {
+      "A": "Gemeinsam die Entscheidungskriterien festlegen",
+      "B": "Sofort über die Vorschläge abstimmen lassen",
+      "C": "Unrealistische Vorschläge gleich selbst streichen"
+    },
+    "richtig": "A",
+    "erklaerung": "Die Regel heisst «erst Massstäbe setzen, dann entscheiden»: Die Kriterien werden festgelegt, bevor die Lösungen beurteilt werden. Vorschläge vorschnell zu streichen widerspricht der Regel, keine voreilige Kritik zuzulassen.",
+    "quelle": "Careum HKB C, S. 70"
+  },
+  {
+    "id": "1.05-3",
+    "ls": "LS 1.05",
+    "thema": "Muss- und Soll-Vorgaben",
+    "frage": "Welche Vorgabe zählt laut Careum zu den Soll-Vorgaben, die einer Fachperson Betreuung als Orientierung und Richtschnur dienen?",
+    "antworten": {
+      "A": "Die Schweigepflicht nach dem Datenschutzgesetz",
+      "B": "Das Leitbild und die Betreuungskonzepte des Betriebs",
+      "C": "Das Recht der betreuten Person auf Privatsphäre"
+    },
+    "richtig": "B",
+    "erklaerung": "Betriebliche Vorgaben wie Leitbild und Betreuungskonzepte gehören zu den Soll-Vorgaben. Gesetze wie das Datenschutzgesetz und persönliche Rechte anderer wie die Privatsphäre sind zwingende Muss-Vorgaben.",
+    "quelle": "Careum HKB C, S. 75-76"
+  }
+]

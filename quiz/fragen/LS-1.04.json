@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.04-1",
+    "ls": "LS 1.04",
+    "thema": "Stufen der Partizipation",
+    "frage": "Eine betreute Person wird nach ihrer Meinung gefragt, diese wird ernst genommen, den endgültigen Entscheid trifft aber die Leitung. Welche Stufe nach Kühn ist das?",
+    "antworten": {
+      "A": "Mitsprache",
+      "B": "Mitbestimmung",
+      "C": "Information"
+    },
+    "richtig": "A",
+    "erklaerung": "Bei der Mitsprache wird die Meinung erfragt und ernst genommen, entscheiden tut aber die Leitung. Bei der Mitbestimmung wäre die Person gleichberechtigt am Entscheid beteiligt, bei der Information würde sie nur informiert, nicht gefragt.",
+    "quelle": "Careum HKB C, S. 13; Fachtext Kühn"
+  },
+  {
+    "id": "1.04-2",
+    "ls": "LS 1.04",
+    "thema": "Push- und Pull-Faktoren",
+    "frage": "Welcher dieser Migrationsgründe ist laut Lehrmittel ein Pull-Faktor?",
+    "antworten": {
+      "A": "Hohe Arbeitslosigkeit",
+      "B": "Arbeitskräftemangel",
+      "C": "Fehlende Bildungsmöglichkeiten"
+    },
+    "richtig": "B",
+    "erklaerung": "Pull-Faktoren sind anziehende Kräfte im Zielland, dazu gehören geringe Arbeitslosigkeit und Arbeitskräftemangel. Hohe Arbeitslosigkeit und fehlende Bildungsmöglichkeiten stossen im Herkunftsland ab und sind deshalb Push-Faktoren.",
+    "quelle": "Careum HKB A, S. 146"
+  },
+  {
+    "id": "1.04-3",
+    "ls": "LS 1.04",
+    "thema": "Transkulturelle Kompetenz",
+    "frage": "Eine Fachperson prüft, welche eigenen Werte und Vorurteile ihr Bild einer betreuten Person prägen. Welchen Aspekt transkultureller Kompetenz zeigt sie?",
+    "antworten": {
+      "A": "Hintergrundwissen",
+      "B": "Grundhaltung in der Begegnung",
+      "C": "Selbstreflexion"
+    },
+    "richtig": "C",
+    "erklaerung": "Selbstreflexion heisst, über die eigene kulturelle Identität, Werte und Überzeugungen nachzudenken und eigene Vorurteile zu erkennen. Die Grundhaltung betrifft die offene, interessierte Begegnung mit dem Gegenüber, das Hintergrundwissen das Wissen über Kulturen und Religionen.",
+    "quelle": "Careum HKB A, S. 142-143"
+  },
+  {
+    "id": "1.04-4",
+    "ls": "LS 1.04",
+    "thema": "Sozialraumorientierung",
+    "frage": "Eine Fachperson unterstützt so wenig wie möglich und so viel wie nötig, damit die Hilfe langfristig nicht mehr gebraucht wird. Welches Handlungsprinzip ist das?",
+    "antworten": {
+      "A": "Ausrichtung am Willen und an den Interessen",
+      "B": "Aktivierung von Eigeninitiative und Selbsthilfe",
+      "C": "Berücksichtigung persönlicher und sozialräumlicher Ressourcen"
+    },
+    "richtig": "B",
+    "erklaerung": "Beim Prinzip Aktivierung von Eigeninitiative und Selbsthilfe ist die Aktivierung wichtiger als die Betreuung, und die Unterstützung soll auf lange Sicht überflüssig werden. Die Ausrichtung am Willen fragt dagegen, was die Person selbst anstrebt.",
+    "quelle": "Careum HKB C, S. 24-29"
+  }
+]
